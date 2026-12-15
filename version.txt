@@ -1,5 +1,4 @@
-v0.5 (Thika) — 17 October 2026 — Decelerating temporal-horizon curvature regularity, spectral-flow scalar tilt, and tensor-pump benchmark
+v0.6 (Thika) — 15 December 2026 — Dual-frame thermodynamic equivalence and geodesic-complete temporal-horizon alignment
 
-- Proved matter-frame curvature regularity and geodesic completeness on the decelerating temporal-horizon branch A_clock(eta) ~ eta^-p (0 < p <= 1/2), where all curvature invariants vanish asymptotically at the past temporal boundary T^-
-- Derived the scalar perturbation spectrum from clock-field fluctuations (n_s - 1 = -2 epsilon_field; Planck n_s = 0.9649 gives epsilon_field = 0.01755) and integrated the assigned tensor-pump equation across the finite transition profile, obtaining r(k_pivot) = 1.9 x 10^-9 and r_max = 5.2 x 10^-7 (well below the BICEP/Keck bound r < 0.036)
-- Aligned the effective stress-energy, BBN, and recombination interfaces with the unified (3+1) ADM static-space gravitational action and companion Paper 29 ambient-bath boundary
+- Established the exact dual-frame equivalence between static-space chronometric unit calibration and matter-frame thermal evolution across the asymptotic past temporal horizon
+- Aligned early-universe spectral-flow and disformal curvature-regularity formulations with the standalone two-metric chronometric framework and synchronized companion citations

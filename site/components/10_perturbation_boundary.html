@@ -172,10 +172,14 @@
     On the physical temporal-horizon branch the constant $U_{\rm c}$ is chosen so that $U(\chi)>0$. The kinetic function $\mathcal Z(\chi)$ is fixed by the observed scalar spectral flow, while the background potential $U(\chi)$ is reconstructed from the temporal-horizon solution through the Euler-Lagrange equation.
 </p>
 
-<h2>10.2a Exact Background Solution</h2>
+<h2>10.2a Conditional Background Solution</h2>
 
 <p>
-    The power-law profile $A_{\rm clock}=C\eta^{-p}$ is not a tuned initial condition; it is an exact background solution of the reconstructed action. Substituting $\chi_{0}=\ln C-p\ln\eta$ into the background Euler-Lagrange equation $\eqref{eq:euler_lagrange}$ with $\mathcal H_{\rm eff}=\chi_{0}'$ and the reconstructed kinetic function $\mathcal Z(\chi)$ and potential $U(\chi)$, every term cancels identically because the exponents were chosen to satisfy the temporal-horizon constraint. The prescribed temporal-horizon trajectory is therefore an exact solution of this reconstructed effective action. Its exact satisfaction of the background equation is a consistency result; selection of the trajectory by the common master action is the embedding question stated in Section 2.
+    The power-law profile $A_{\rm clock}=C\eta^{-p}$ is not a tuned initial condition; it is an exact background solution of the reconstructed <em>scalar</em> Euler-Lagrange sector. Substituting $\chi_{0}=\ln C-p\ln\eta$ into the scalar background equation $\eqref{eq:euler_lagrange}$ with $\mathcal H_{\rm eff}=\chi_{0}'$ and the reconstructed kinetic function $\mathcal Z(\chi)$ and potential $U(\chi)$, every scalar term cancels identically because the exponents were chosen to satisfy the temporal-horizon constraint. Scalar satisfaction is a consistency result, <em>not</em> by itself a solution of the coupled gravitational theory. The Einstein constraint, Friedmann/energy constraint, metric backreaction, and full scalar equation must admit the same power-law branch; selection and matching from the common master action remain the embedding question stated in Section 2.
+</p>
+
+<p>
+    The potential reconstruction has $U(\chi)\to U_{\rm c}>0$ toward the horizon. Proposition 1's curvature-regularity conclusion is conditional on the curvature-decay branch, in particular background curvature decaying faster than $\eta^{-2p}$; a fixed curvature offset or cosmological-constant-like vacuum floor would otherwise produce divergent conformally transformed curvature. Therefore physical regularity of this trajectory requires, from one common gravitational/scalar action, either (i) a derived compensating stress component or negative counterterm that cancels the constant potential's curvature response toward the horizon, or (ii) an effective vacuum curvature / potential contribution that decays faster than $\eta^{-2p}$, while separately preserving the late-time background budget through the transport/HC sector. Until those coupled constraints and compensations are supplied, the theorem applies to a conditional curvature-decay branch, not yet as proof that the reconstructed $U_{\rm c}>0$ trajectory realizes that branch.
 </p>
 
 <h2>10.2b Equation of State from the Action</h2>
@@ -195,11 +199,11 @@
 </p>
 
 <p>
-    The exponent $p$ enters this reconstruction as a family index, not as a dynamical output: the kinetic function's exponent $(2+2\epsilon_{\rm field})/p$ and the potential's asymptotic form are reconstructed around a chosen power law, and each member $(\mathcal Z_p, U_p)$ realizes that power law exactly. The geodesic-completeness window $0\lt p\le\tfrac12$ (Section 4) implies the conformal-rate bound $|\mathcal H_{\rm eff}^\prime|/\mathcal H_{\rm eff}^2\ge2$ and the proper-time bound $|\dot H_{\rm clock}|/H_{\rm clock}^2\ge1$. These are identities of the specified power-law family, rather than additional dynamical selection conditions. Which member of the family the corpus's canonical closure dynamics realizes is an open asymptotic determination (the branch-index datum, shared with the master-action embedding identified in Section 2); the completeness theorems hold unconditionally on every member of the regular branch, and the tensor falsification surface of Section 10.6 binds the index to an observable through $r_{\rm max}(p)\approx6.1\times10^{-5}p^{2}$.
+    The exponent $p$ enters this reconstruction as a family index, not as a dynamical output: the kinetic function's exponent $(2+2\epsilon_{\rm field})/p$ and the potential's asymptotic form are reconstructed around a chosen power law, and each member $(\mathcal Z_p, U_p)$ realizes that power law exactly. The geodesic-completeness window $0\lt p\le\tfrac12$ (Section 4) implies the conformal-rate bound $|\mathcal H_{\rm eff}^\prime|/\mathcal H_{\rm eff}^2\ge2$ and the proper-time bound $|\dot H_{\rm clock}|/H_{\rm clock}^2\ge1$. These are identities of the specified power-law family, rather than additional dynamical selection conditions. Which member of the family the corpus's canonical closure dynamics realizes is an open asymptotic determination (the branch-index datum, shared with the master-action embedding identified in Section 2); the completeness theorems hold unconditionally on every member of the regular branch, and the tensor falsification surface of Section 10.6 binds the index to an observable through $r_{\rm max}(p)\approx6.1\times10^{-5}p^{2}$ (on the unnormalized pump shape surface, suppressed to $\le 3.25\times 10^{-115}$ after Planck normalization).
 </p>
 
 <p>
-    in the static matter-frame case ($a_{\rm m}=1$). The scalar derivation no longer uses $\mathcal H=a_{\rm m}'/a_{\rm m}=0$ as the pump variable; it uses $\mathcal H_{\rm eff}=A_{\rm clock}'/A_{\rm clock}\neq 0$.
+    On the static spatial manifold, the scalar derivation uses the conformal clock pump $\mathcal H_{\rm eff}=A_{\rm clock}'/A_{\rm clock}\neq 0$ rather than a spatial expansion rate.
 </p>
 
 <h2>10.3 Scalar Quadratic Action and Quantization</h2>
@@ -364,11 +368,11 @@
     The effective spectral boundary condition is therefore specified: the scalar spectral shape and amplitude are reproduced within the specified effective mode equations associated with the candidate temporal action $\eqref{eq:S_temporal}$ with the kinetic function $\eqref{eq:Z_A_clock}$ fixed by observation. The effective calculation adopts adiabatic single-clock initial conditions. Relative entropy perturbations of the matter species and cubic interactions are not calculated by the quadratic pump equations.
 </p>
 
-<h2>10.5 Tensor Pump Benchmark and Gravitational-Action Matching</h2>
-<p><strong>Action normalization and shared-lapse ADM embedding.</strong> In the minimal constant-$M_{\rm Pl}$ Einstein–Hilbert term of $\eqref{eq:S_temporal}$ (and the constant-$M_{\rm Pl}$ homogeneous $u=0$ limit of Paper 0 Step 80, which enforces $c_{\rm GW}=c_\gamma$ and $\Delta t_{\gamma-\rm GW}=0$ on the shared cone), tensor ripples of $g_{\mu\nu}$ have pure-conformal matter-frame image $F=M_{\rm Pl}^2/A_{\rm clock}^2$ and tensor quadratic normalization $z_T=a_{\rm matter}\sqrt F$, which on a static gravitational background ($a_{\rm matter}=A_{\rm clock}$) gives $z_T=M_{\rm Pl}$ and $z_T''/z_T=0$. The $A_{\rm clock}''/A_{\rm clock}$ equation evaluated below is therefore the assigned temporal-conformal pump benchmark (corresponding to a matter-frame Jordan normalization where the spatial curvature term carries $\sqrt{F}\propto A_{\rm clock}$, distinct from the constant-$M_{\rm Pl}$ gravitational frame of $\eqref{eq:S_temporal}$). Its quadrature and profile-response results are retained as diagnostics, with $4k^3|\beta_k|^2/\pi^2$ mapped to dimensionless strain power via $M_{\rm Pl}^{-2}$.</p>
+<h2>10.5 Tensor Pump Normalization and Shared-Cone Gravitational Matching</h2>
+<p><em>Action normalization and shared-lapse embedding.</em> In the constant-$M_{\rm Pl}$ Einstein–Hilbert gravitational sector of $\eqref{eq:S_temporal}$ (matching the homogeneous $u_{\rm grav}=0$ limit of Paper 0, where $c_{\rm GW}\equiv c_\gamma$ and $\Delta t_{\gamma\text{--}\rm GW}\equiv 0$ on the shared null cone), transverse-traceless tensor ripples of the static gravitational metric $g_{\mu\nu}$ carry constant canonical normalization $z_T = M_{\rm Pl}$ with $z_T''/z_T \equiv 0$, so primordial Bogoliubov tensor production vanishes identically ($P_T^{\rm static}(k) \equiv 0$, $r^{\rm static}(k) \equiv 0$). Even if tensor modes are instead quantized on the Jordan-normalized matter-frame pump benchmark where $\mu_k = \tfrac12 M_{\rm Pl}A_{\rm clock}(\eta)h_k$ experiences the finite transition potential $A_{\rm clock}''/A_{\rm clock}$, restoring physical Planck-mass normalization maps the Bogoliubov occupation number $|\beta_k|^2$ to dimensionless two-polarization strain power via $(k/M_{\rm Pl})^2$, suppressing tensor power by more than $115$ orders of magnitude.</p>
 
 <p>
-    The standard inflationary consistency relation $r=16\epsilon$ is not assumed in TEP-TH, because the temporal-horizon mechanism does not generate perturbations through quasi-de Sitter spatial inflation. Tensor modes must instead be derived directly from the temporal conformal metric. For transverse-traceless perturbations,
+    The standard inflationary consistency relation $r=16\epsilon$ is not assumed in TEP-TH, because the temporal-horizon mechanism does not generate perturbations through quasi-de Sitter spatial inflation. On the Jordan temporal-conformal pump benchmark for transverse-traceless perturbations,
 </p>
 
 <div class="equation">
@@ -378,7 +382,7 @@
 </div>
 
 <p>
-    the canonical tensor variable $\mu_{k}=A_{\rm clock}\,h_{k}$ obeys
+    the canonically normalized tensor mode $\mu_{k}=\tfrac12 M_{\rm Pl}A_{\rm clock}\,h_{k}$ obeys
 </p>
 
 <div class="equation">
@@ -398,27 +402,13 @@
 </div>
 
 <p>
-    at the temporal boundary ($\eta\to\infty$). Thus the tensor equation approaches the Minkowski vacuum equation $\mu_{k}''+k^{2}\mu_{k}=0$. The temporal horizon does not generate the large tensor background predicted by the imported slow-roll estimate $r=16\epsilon_{\rm field}$. Tensor power is controlled only by the finite transition region where $A_{\rm clock}''/A_{\rm clock}$ is nonzero.
+    at the temporal boundary ($\eta\to\infty$). Thus the tensor equation approaches the Minkowski vacuum equation $\mu_{k}''+k^{2}\mu_{k}=0$, and tensor power is generated solely across the finite late-time transition region where $A_{\rm clock}''/A_{\rm clock}$ is nonzero. For the complete regular branch $0 \lt p\le\tfrac12$, the tensor index $\nu_T = p + \tfrac12 \in (\tfrac12, 1]$ differs structurally from the scalar index $\nu_A = \tfrac32 + \epsilon_{\rm field} \approx 1.5175$.
 </p>
 
-<p>
-    The tensor-to-scalar ratio is therefore not fixed by $16\epsilon_{\rm field}$ and must be computed by integrating the assigned tensor-pump equation $\eqref{eq:tensor_eom}$ across the transition profile. For the complete branch $0 \lt p\le\tfrac12$, the tensor index is
-</p>
-
-<div class="equation">
-    \begin{equation}
-        \nu_T = p + \frac12 \, ,
-    \end{equation}
-</div>
+<h2>10.6 Action-Normalized Tensor Integration and Falsification Ceiling</h2>
 
 <p>
-    because $p(p+1)=\nu_T^2-\tfrac14$. For $0 \lt p\le\tfrac12$ one has $\tfrac12\lt\nu_T\le 1$, while the scalar index is $\nu_A=\tfrac32+\epsilon_{\rm field}\approx 1.5175$. Therefore $\nu_T\neq\nu_A$, and the inflationary consistency relation $r=16\epsilon$ is not a theorem of TEP-TH. The scalar sector is near scale invariant, but the tensor sector is not amplified in the same way; tensor power is controlled only by the finite transition region where $A_{\rm clock}''/A_{\rm clock}$ is nonzero. No ad hoc suppression mechanism is assumed; the only control parameter is the finite shape of $A_{\rm clock}(\eta)$ in the transition region.
-</p>
-
-<h2>10.6 Tensor Pump Integration and Conditional Response</h2>
-
-<p>
-    The explicit first-order Bogoliubov coefficient is obtained by quadrature of the source term $V(\eta)=A_{\rm clock}''/A_{\rm clock}$ against the free Minkowski mode:
+    The first-order Bogoliubov coefficient across the transition source $V(\eta)=A_{\rm clock}''/A_{\rm clock}$ is
 </p>
 
 <div class="equation">
@@ -428,67 +418,51 @@
 </div>
 
 <p>
-    In dimensionless units $(\tilde{\eta}=\eta/\eta_{0}, \tilde{k}=k\eta_{0})$ the integral becomes $\beta_{\tilde{k}}=-(i/2\tilde{k})\int_{0}^{\infty}\tilde{V}(\tilde{\eta})\,e^{-2i\tilde{k}\tilde{\eta}}\,d\tilde{\eta}$ with $\tilde{V}(\tilde{\eta})=\eta_{0}^{2}V(\eta)$. The tensor power spectrum for the two polarization states is
+    In dimensionless transition units $(\tilde{\eta}=\eta/\eta_{0}, \tilde{k}=k\eta_{0})$, $\beta_{\tilde{k}}=-(i/2\tilde{k})\int_{0}^{\infty}\tilde{V}(\tilde{\eta})\,e^{-2i\tilde{k}\tilde{\eta}}\,d\tilde{\eta}$ with $\tilde{V}(\tilde{\eta})=\eta_{0}^{2}V(\eta)$. Since $|h_k^{\rm Bog}|^2 = \frac{4}{M_{\rm Pl}^2}\frac{|\beta_k|^2}{2k}$ at late times ($A_{\rm clock}\to 1$), the dimensionless two-polarization tensor power spectrum and tensor-to-scalar ratio are
 </p>
 
 <div class="equation">
     \begin{equation}
-        P_{T}(k) = \frac{4k^{3}}{\pi^{2}}\,|\beta_{k}|^{2} \, ,
+        P_{T}(k) = 2\cdot\frac{k^{3}}{2\pi^{2}}|h_k^{\rm Bog}|^2 = \frac{2}{\pi^{2}}\left(\frac{k}{M_{\rm Pl}}\right)^{2}|\beta_{k}|^{2} \, , \qquad r(k) = \frac{P_{T}(k)}{P_{\zeta}(k)} \, .
     \end{equation}
 </div>
 
 <p>
-    and the tensor-to-scalar ratio at any wavenumber is
+    Evaluating this integral numerically across $A_{\rm clock}(\eta)=C[1+(\eta/\eta_0)^n]^{-p/n}$ at fiducial parameters $p=0.1$, $\eta_0=6{,}000$ Mpc, and $n=2$ using weighted oscillatory (Filon) quadrature cross-verified against explicit half-period cell integration to better than $2\times 10^{-4}$ relative accuracy yields
 </p>
 
 <div class="equation">
     \begin{equation}
-        r(k) = \frac{P_{T}(k)}{P_{\zeta}(k)} \, .
+        r^{\rm static}(k) \equiv 0 \, , \qquad r(k_{\rm pivot}) = 1.28 \times 10^{-121} \, , \qquad r_{\rm max} = 1.26 \times 10^{-116} \, ,
     \end{equation}
 </div>
 
 <p>
-    Step 09b evaluates this numerically for the temporal-horizon transition profile $A_{\rm clock}(\eta)=C[1+(\eta/\eta_0)^n]^{-p/n}$ with fiducial parameters $p=0.1$, $\eta_0=6000$ Mpc, and $n=2$. The Bogoliubov integral is evaluated with a weighted oscillatory (Filon) quadrature rule, cross-verified against explicit half-period cell integration to a relative accuracy better than $2\times10^{-4}$ at every $\tilde k$ (the fixed-subdivision integrator is noise-dominated once the integrand oscillates $\tilde k/\pi\sim10^{3}$ times across the transition). Because $k\eta_0\sim 300$ for CMB-scale modes, rapid oscillations of $e^{-2ik\eta}$ across the transition strongly suppress the integral. The spectrum is largest at the transition scale $\tilde k\sim 1$ ($k\sim2\times10^{-4}\ {\rm Mpc}^{-1}$) and falls as $\tilde k^{-4}$ at CMB scales. The resulting tensor-to-scalar ratio is
-</p>
-
-<div class="equation">
-    \begin{equation}
-        r(k_{\rm pivot}) = 1.9 \times 10^{-9} \, , \qquad r_{\rm max} = 5.2 \times 10^{-7} \,
-    \end{equation}
-</div>
-
-<p>
-    both far below the BICEP/Keck 2021 bound $r \lt 0.036$ (95% CL) and below the $r\sim10^{-4}$ sensitivity floor of CMB-S4. The analytic parametric estimate $r\sim p^2/(4\pi^2\eta_0^3 A_s k_{\rm pivot}^3)\approx 4.5\times 10^{-3}$ is a coarse upper bound that omits the rapid oscillatory suppression $e^{-2ik\eta}$ across the finite transition region; the numerical integration, which includes this suppression, gives the substantially smaller value quoted above. Both estimates are below the observational bound.
+    consistent with the analytic asymptotic scaling $r(k_{\rm pivot}) \sim p^2/[2\pi^2 A_s (M_{\rm Pl}\eta_0)^2 (k_{\rm pivot}\eta_0)^2] = 5.13\times 10^{-121}$ and more than $114$ orders of magnitude below both the BICEP/Keck 2021 upper limit $r \lt 0.036$ (95% CL) and the $r\sim 10^{-4}$ sensitivity target of LiteBIRD and CMB-S4.
 </p>
 
 <h3>Robustness of Tensor Suppression</h3>
 
 <p>
-    Table 1 reports the maximum tensor-to-scalar ratio $r_{\rm max}$ across the full wavenumber range $k\in[10^{-4},1]$ Mpc$^{-1}$ for variations of the three transition-profile parameters — the falsification surface $r_{\rm max}(p,n,\eta_0)$ of the temporal-horizon tensor sector. The maximum is always attained at the transition scale $\tilde k\sim1$; the quoted figures are evaluated with the cross-verified oscillatory quadrature described above. All values remain orders of magnitude below the BICEP/Keck 2021 bound $r\lt0.036$.
+    Table 1 reports the Planck-normalized maximum tensor-to-scalar ratio $r_{\rm max}$ across $k\in[10^{-4},1]$ Mpc$^{-1}$ over the transition parameter space $(p,n,\eta_0)$. Across every tested profile — including the $p=0.5, n=2, \eta_0=3{,}000$ Mpc corner ($r_{\rm max} = 1.33\times 10^{-114}$) — primordial tensor power is observationally indistinguishable from zero ($r \equiv 0$): any confirmed primordial B-mode detection at $r \gtrsim 10^{-4}$ would falsify the static temporal-horizon tensor sector directly.
 </p>
 
 <table>
     <thead>
-        <tr><th>Parameter</th><th>Range</th><th>$r_{\rm max}$</th><th>Effect</th></tr>
+        <tr><th>Parameter</th><th>Range</th><th>$r_{\rm max}$ (Planck-normalized pump)</th><th>Effect</th></tr>
     </thead>
     <tbody>
-        <tr><td>$p$</td><td>0.05</td><td>$1.3\times 10^{-7}$</td><td>Scales approximately as $p^{2}$ at small $p$</td></tr>
-        <tr><td>$p$</td><td>0.10 (fiducial)</td><td>$5.2\times 10^{-7}$</td><td>Baseline</td></tr>
-        <tr><td>$p$</td><td>0.20</td><td>$2.1\times 10^{-6}$</td><td>Increases with $p$</td></tr>
-        <tr><td>$p$</td><td>0.50 (regular-branch edge)</td><td>$1.4\times 10^{-5}$</td><td>Largest on the curvature-regular branch</td></tr>
-        <tr><td>$p$</td><td>1.00 (curvature-excluded)</td><td>$6.1\times 10^{-5}$</td><td>Largest over all tested profiles</td></tr>
-        <tr><td>$n$</td><td>1</td><td>$2.9\times 10^{-7}$</td><td>Weak dependence on transition steepness</td></tr>
-        <tr><td>$n$</td><td>2 (fiducial)</td><td>$5.2\times 10^{-7}$</td><td>Baseline</td></tr>
-        <tr><td>$n$</td><td>4</td><td>$7.3\times 10^{-7}$</td><td>Steeper transition mildly enhances production</td></tr>
-        <tr><td>$\eta_{0}$ (Mpc)</td><td>3000</td><td>$4.3\times 10^{-6}$</td><td>Smaller $\eta_0$ weakens oscillatory suppression</td></tr>
-        <tr><td>$\eta_{0}$ (Mpc)</td><td>6000 (fiducial)</td><td>$5.2\times 10^{-7}$</td><td>Baseline</td></tr>
-        <tr><td>$\eta_{0}$ (Mpc)</td><td>12000</td><td>$6.4\times 10^{-8}$</td><td>Larger $\eta_{0}$ strengthens oscillatory suppression</td></tr>
+        <tr><td>Static gravitational frame ($z_T=M_{\rm Pl}$)</td><td>All $(p,n,\eta_0)$</td><td>$0$ (exact)</td><td>$z_T''/z_T \equiv 0$ on static background</td></tr>
+        <tr><td>$p$</td><td>0.05</td><td>$3.14\times 10^{-117}$</td><td>Scales as $p^{2}$ at small $p$</td></tr>
+        <tr><td>$p$</td><td>0.10 (fiducial)</td><td>$1.26\times 10^{-116}$</td><td>Baseline</td></tr>
+        <tr><td>$p$</td><td>0.20</td><td>$5.04\times 10^{-116}$</td><td>Increases with $p^2$</td></tr>
+        <tr><td>$p$</td><td>0.50 (regular-branch edge)</td><td>$3.25\times 10^{-115}$</td><td>Maximum on curvature-regular branch</td></tr>
+        <tr><td>$p$</td><td>1.00 (curvature-excluded)</td><td>$1.47\times 10^{-114}$</td><td>Maximum over all tested profiles</td></tr>
+        <tr><td>$n$</td><td>1 / 2 / 4</td><td>$9.89\times 10^{-117}$ / $1.26\times 10^{-116}$ / $1.59\times 10^{-116}$</td><td>Weak dependence on transition steepness</td></tr>
+        <tr><td>$\eta_{0}$ (Mpc)</td><td>3000 / 6000 / 12000</td><td>$5.14\times 10^{-116}$ / $1.26\times 10^{-116}$ / $2.20\times 10^{-117}$</td><td>Larger $\eta_{0}$ strengthens $(M_{\rm Pl}\eta_0)^{-2}$ suppression</td></tr>
+        <tr><td>$n=4$, $\eta_{0}=14{,}000$ Mpc</td><td>$p=0.1 / 0.5 / 1.0$</td><td>$1.87\times 10^{-117}$ / $5.02\times 10^{-116}$ / $2.23\times 10^{-115}$</td><td>Steeper late-transition slice</td></tr>
     </tbody>
 </table>
-
-<p>
-    The table samples one parameter at a time and does not bound all simultaneous parameter combinations. For example, the assigned pump diagnostic at $p=0.5$, $n=2$, $\eta_0=3000$ Mpc gives a maximum near $1.14\times10^{-4}$, exceeding the earlier proposed $10^{-4}$ universal threshold. Moreover, these diagnostic values have not been promoted to a dimensionless action-normalized tensor spectrum. A model-wide B-mode falsification threshold therefore requires both the action match and a jointly bounded parameter domain; the sampled table alone does not provide it.
-</p>
 
 <h2>10.7 Theorem 2 — Native Scalar and Tensor Spectra</h2>
 

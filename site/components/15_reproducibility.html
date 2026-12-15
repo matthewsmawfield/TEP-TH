@@ -18,22 +18,23 @@
 <p>
     The TEP-TH pipeline can be executed using the provided scripts:
 </p>
-<pre><code>cd scripts/steps
-python step_00_temporal_horizon_mapping.py
-python step_01_matter_frame_curvature.py
-python step_02_geodesic_completeness.py
-python step_03_effective_stress_energy.py
-python step_04_full_bbn_abundances.py
-python step_05_recombination_visibility.py
-python step_06_cmb_blackbody_origin.py
-python step_07_entropy_arrow.py
-python step_08_primordial_perturbation_boundary.py
-python step_09b_native_tensor_integration.py
-python step_10_cmb_lss_class.py
+<pre><code>python scripts/run_pipeline.py
+# Or run individual steps from the repository root:
+python scripts/steps/step_00_temporal_horizon_mapping.py
+python scripts/steps/step_01_matter_frame_curvature.py
+python scripts/steps/step_02_geodesic_completeness.py
+python scripts/steps/step_03_effective_stress_energy.py
+python scripts/steps/step_04_full_bbn_abundances.py
+python scripts/steps/step_05_recombination_visibility.py
+python scripts/steps/step_06_cmb_blackbody_origin.py
+python scripts/steps/step_07_entropy_arrow.py
+python scripts/steps/step_08_primordial_perturbation_boundary.py
+python scripts/steps/step_09b_native_tensor_integration.py
+python scripts/steps/step_10_cmb_lss_class.py
 </code></pre>
 <h2>Key Pipeline Outputs</h2>
 <ul>
-    <li><strong>step_01_matter_frame_curvature.json / .csv</strong>: Proposition 1 verification (pure conformal curvature vanishing) and disformal compensation analysis (critical power $n=4$, lapse divergence test)</li>
+    <li><strong>step_01_matter_frame_curvature.json / .csv</strong>: Proposition 1 verification (pure conformal curvature vanishing) and disformal compensation analysis (critical power $n=3$, lapse divergence test)</li>
     <li><strong>step_04_full_bbn_abundances.json / .csv</strong>: BBN abundance validation (Y_p, D/H, He3/H, Li7/H, N_eff)</li>
     <li><strong>step_05_recombination_visibility.json / .csv</strong>: Recombination epoch ($z_*$, $r_s$, $\theta_s$), LCDM and TEP comparison</li>
     <li><strong>step_09b_native_tensor_integration.json / .csv</strong>: Native tensor-mode integration (r(k_pivot), r_max, Bogoliubov coefficients)</li>
@@ -61,5 +62,5 @@ python step_10_cmb_lss_class.py
 </ul>
 <h2>Version Control</h2>
 <p>
-    This work uses version v0.5 (Thika) of the TEP-TH pipeline, first published 18 June 2026. The repository maintains a complete history of all changes through Git version control.
+    This work uses version v0.6 (Thika) of the TEP-TH pipeline, first published 18 June 2026. The repository maintains a complete history of all changes through Git version control.
 </p>

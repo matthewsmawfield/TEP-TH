@@ -47,7 +47,7 @@
     "step_00_temporal_horizon_mapping": "f36b4857c511d1145cea3b4cfeda2018499738e1f6ea658effc615843c560bdb",
     "step_01_matter_frame_curvature": "1f167253769e414914bded203fc70a78dddc09e6379a324b061d88c7637690d5",
     "step_02_geodesic_completeness": "3ebe33d0ed7f10c5ac6f545e50defe8fee5dfe308a7b2a4b77521cc8c5458aee",
-    "step_03_effective_stress_energy": "a4a5330ab3c061233b511e134a2b6e6ee7ddea9d6cfa0d6655cf6c317889ce0a",
+    "step_03_effective_stress_energy": "3bf601047b7aaa169d21fdf8cf58a83e34c3537d566a89aac433723245126f6a",
     "step_04_full_bbn_abundances": "fc7341c62bbf94004570ca044977e61155a3c406f7a36d1d2322c5e958022a3b",
     "step_05_recombination_visibility": "b5f4683fd34521a4c6119afadba15782ed8be93b89a3a151c0b81714eb72d231",
     "step_06_cmb_blackbody_origin": "9ef6100770655645ff0cf233dbebd97ba7ce6b8074f81a84f061f0093144d659",
@@ -127,5 +127,5 @@
       "status": true
     }
   },
-  "timestamp": 1792147041
+  "timestamp": 1796830799
 }

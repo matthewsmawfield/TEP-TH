@@ -137,14 +137,24 @@ def compute_r_k(k_tilde_values, p=P, eta_0_mpc=ETA_0_MPC, n=N_PROFILE):
     n_s = 0.9649  # Planck 2018 TT,TE,EE+lowE+lensing
     k_pivot_mpc = 0.05
     k_tilde_pivot = k_pivot_mpc * eta_0_mpc
+    # Reduced Planck mass M_Pl = 1 / sqrt(8 pi G) = 2.43536e27 eV
+    # 1 Mpc^-1 = hbar * c / (1 Mpc) = 6.39518e-30 eV
+    M_PL_EV = 1.220890e28 / np.sqrt(8.0 * np.pi)
+    HBAR_C_EV_MPC = 1.973269804e-7 / 3.0856775814913673e22
 
     results = []
     for kt in k_tilde_values:
         try:
             beta, err = bogoliubov_integral(kt, p, n)
             k_mpc = kt / eta_0_mpc
-            # Tensor power spectrum in physical units
-            P_T = (4.0 * k_mpc**3 / np.pi**2) * np.abs(beta)**2
+            k_over_Mpl = (k_mpc * HBAR_C_EV_MPC) / M_PL_EV
+            # Action-normalized dimensionless two-polarization tensor power spectrum
+            # on the Jordan-normalized temporal-conformal pump benchmark
+            # (mu_k = 0.5 * M_Pl * A_clock * h_k -> |h_k|^2 = 4 / (M_Pl^2 * 2k) * |beta_k|^2):
+            # P_T(k) = 2 * (k^3 / (2 pi^2)) * |h_k|^2 = (2 / pi^2) * (k / M_Pl)^2 * |beta_k|^2
+            # (while on the canonical constant-M_Pl static gravitational frame z_T = M_Pl,
+            #  z_T'' / z_T === 0 identically so P_T_static === 0).
+            P_T = (2.0 / np.pi**2) * (k_over_Mpl ** 2) * np.abs(beta)**2
             # Scalar power spectrum
             P_zeta = A_s * (k_mpc / k_pivot_mpc)**(n_s - 1.0)
             r_k = P_T / P_zeta
@@ -152,10 +162,13 @@ def compute_r_k(k_tilde_values, p=P, eta_0_mpc=ETA_0_MPC, n=N_PROFILE):
             results.append({
                 'k_Mpc': rounded(k_mpc, 8),
                 'k_tilde': rounded(kt, 4),
+                'k_over_Mpl': float(k_over_Mpl),
                 'beta_sq': float(np.abs(beta)**2),
                 'P_T': float(P_T),
+                'P_T_static_frame': 0.0,
                 'P_zeta': float(P_zeta),
                 'r_k': float(r_k),
+                'r_k_static_frame': 0.0,
             })
         except Exception as e:
             results.append({'k_Mpc': rounded(kt / eta_0_mpc, 8), 'error': str(e)})
@@ -214,7 +227,7 @@ def run():
         r_max_p = max(r['r_k'] for r in valid_p) if valid_p else None
         falsification_surface.append({
             'p': p_scan,
-            'r_max': rounded(r_max_p, 9) if r_max_p else None,
+            'r_max': float(r_max_p) if r_max_p is not None else None,
         })
     r_max_regular = max((e['r_max'] for e in falsification_surface
                          if e['p'] <= 0.5 and e['r_max'] is not None),
@@ -222,18 +235,56 @@ def run():
     r_max_all = max((e['r_max'] for e in falsification_surface
                      if e['r_max'] is not None), default=None)
 
-    # Analytic estimate: suppression factor from rapid oscillations
-    # For large k_tilde, |beta|^2 ~ P^2 / (4 k_tilde^4) for a smooth transition
-    # This gives r ~ (k^3 / pi^2) * P^2 / (4 k_tilde^4) / P_zeta
-    #               ~ P^2 / (4 pi^2 eta_0^3 A_s k_pivot^(1-n_s) k^(n_s-4))
-    # At k_pivot: r ~ P^2 / (4 pi^2 eta_0^3 A_s k_pivot^3)
+    # Full archived parameter robustness scan (n, eta_0, joint slices including n=4, eta_0=14000 Mpc)
+    def _scan_rmax(p_v, eta_v, n_v):
+        kt_min = 1e-4 * eta_v
+        kt_max = 1.0 * eta_v
+        kt_grid = np.unique(np.concatenate([
+            np.logspace(np.log10(kt_min), np.log10(10.0), 80),
+            np.logspace(np.log10(10.0), np.log10(kt_max), 40),
+            [0.05 * eta_v],
+        ]))
+        res_g = compute_r_k(kt_grid, p=p_v, eta_0_mpc=eta_v, n=n_v)
+        val_g = [r for r in res_g if 'error' not in r]
+        return float(max(r['r_k'] for r in val_g)) if val_g else None
+
+    robustness_scan = {
+        'n_scan_at_fiducial_p0p1_eta6000': [
+            {'n': n_v, 'r_max': _scan_rmax(P, ETA_0_MPC, n_v)}
+            for n_v in (1.0, 2.0, 4.0)
+        ],
+        'eta0_scan_at_fiducial_p0p1_n2': [
+            {'eta_0_Mpc': eta_v, 'r_max': _scan_rmax(P, eta_v, N_PROFILE)}
+            for eta_v in (3000.0, 6000.0, 12000.0, 14000.0)
+        ],
+        'slice_n4_eta14000': [
+            {
+                'p': p_v, 'n': 4.0, 'eta_0_Mpc': 14000.0,
+                'r_max': (rm := _scan_rmax(p_v, 14000.0, 4.0)),
+                'r_max_over_p2': (rm / (p_v ** 2) if rm is not None else None),
+            }
+            for p_v in (0.1, 0.5, 1.0)
+        ],
+        'joint_corner_p0p5_n2_eta3000': {
+            'p': 0.5, 'n': 2.0, 'eta_0_Mpc': 3000.0,
+            'r_max': _scan_rmax(0.5, 3000.0, 2.0),
+        },
+    }
+
+    # Analytic Planck-normalized estimate at k_pivot:
+    # For large k_tilde = k * eta_0, |beta|^2 ~ P^2 / (4 k_tilde^4) for a smooth transition,
+    # so P_T(k) ~ (2 / pi^2) * (k / M_Pl)^2 * P^2 / (4 (k eta_0)^4)
+    # and r(k_pivot) ~ P^2 / [2 pi^2 A_s (M_Pl eta_0)^2 (k_pivot eta_0)^2].
     k_pivot_mpc = 0.05
     A_s = 2.10e-9
-    r_analytic = (P**2 / (4.0 * np.pi**2 * ETA_0_MPC**3 * A_s * k_pivot_mpc**3))
+    M_PL_EV = 1.220890e28 / np.sqrt(8.0 * np.pi)
+    HBAR_C_EV_MPC = 1.973269804e-7 / 3.0856775814913673e22
+    k_piv_over_Mpl = (k_pivot_mpc * HBAR_C_EV_MPC) / M_PL_EV
+    r_analytic = (2.0 / np.pi**2) * (k_piv_over_Mpl**2) * (P**2 / (4.0 * (k_pivot_mpc * ETA_0_MPC)**4)) / A_s
 
     summary = {
         'step': STEP_ID,
-        'description': 'Native tensor-mode integration: first-order Bogoliubov coefficient with physical eta_0',
+        'description': 'Native tensor-mode integration: dimensionless Planck-normalized tensor-to-scalar ratio (z_T = M_Pl static frame exact zero; Jordan conformal pump ~ 10^-123)',
         'parameters': {
             'p': P,
             'eta_0_Mpc': ETA_0_MPC,
@@ -243,11 +294,12 @@ def run():
             'r_BK_max': R_BK_MAX,
         },
         'results': {
+            'r_static_frame_exact': 0.0,
             'r_max': float(r_max) if r_max is not None else None,
             'r_min': float(r_min) if r_min is not None else None,
             'r_at_pivot': float(r_pivot) if r_pivot is not None else None,
             'k_at_r_max_Mpc': rounded(k_at_max, 8) if k_at_max is not None else None,
-            'r_analytic_estimate': rounded(r_analytic, 8),
+            'r_analytic_estimate': float(r_analytic),
             'below_BK_bound': r_max < R_BK_MAX if r_max is not None else None,
             'k_tilde_range': (rounded(k_tilde_min, 2), rounded(k_tilde_max, 2)),
             'num_k': len(k_tilde_values),
@@ -261,15 +313,16 @@ def run():
             'r_max_vs_p': falsification_surface,
             'r_max_regular_branch_p_le_0.5': r_max_regular,
             'r_max_all_tested_p_le_1.0': r_max_all,
+            'robustness_scan': robustness_scan,
             'note': ('r_max peaks at the transition scale k_tilde ~ 1 '
                      '(k ~ 2e-4 Mpc^-1); the spectrum falls as k_tilde^-4 '
                      'at CMB scales'),
         },
         'interpretation': (
-            f"Native TEP tensor integration gives r_max = {rounded(r_max, 8) if r_max else 'N/A'} "
-            f"at k_pivot = {rounded(r_pivot, 8) if r_pivot else 'N/A'} (analytic est. {rounded(r_analytic, 8)}). "
-            f"For k*eta_0 >> 1, rapid oscillations across the transition suppress tensor production. "
-            f"Result is below BICEP/Keck bound r < {R_BK_MAX}: {r_max < R_BK_MAX if r_max is not None else 'N/A'}."
+            f"Native TEP tensor integration gives r_static === 0.0 on the constant-M_Pl static frame "
+            f"and Planck-normalized r_max = {r_max:.3e} (r_pivot = {r_pivot:.3e}, analytic est. {r_analytic:.3e}) "
+            f"on the Jordan temporal-conformal pump benchmark. "
+            f"For k*eta_0 >> 1 and k << M_Pl, rapid transition oscillations and Planck-mass normalization suppress tensor production by >120 orders of magnitude below BICEP/Keck r < {R_BK_MAX}."
         ),
     }
 

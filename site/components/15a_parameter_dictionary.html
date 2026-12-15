@@ -22,9 +22,9 @@
         </tr>
         <tr>
             <td>$A_{\rm dyn}(z)$</td>
-            <td>Dynamical shear response: $\left(1+z/z_t\right)^{-\epsilon_{\rm dyn}}$</td>
-            <td>TEP-TH</td>
-            <td>Modifies late time evolution</td>
+            <td>Late-time dynamical shear response: $\left(1+z/z_T\right)^{-\epsilon_T}$ (subsuming local notation $\epsilon_{\rm dyn}\to\epsilon_T$)</td>
+            <td>TEP-C0 / TEP-TH</td>
+            <td>$\epsilon_T=0.0194$, $z_T=0.50$ (vanishes at $z\gg z_T$)</td>
         </tr>
         <tr>
             <td>$\alpha_A$</td>
@@ -39,46 +39,28 @@
             <td>Adopted from $\alpha_A$</td>
         </tr>
         <tr>
-            <td>$\epsilon_T^{\rm los}$</td>
-            <td>Late-time line-of-sight transport amplitude (C0 supernova fit)</td>
+            <td>$\epsilon_T$</td>
+            <td>Single physical late-time cosmic-web drift-turnover amplitude ($z_T\simeq 0.50$, vanishing at $z\gg z_T$; pure-conformal null-path check $\epsilon_{\rm los}=0.8826\pm 0.0502$)</td>
             <td>TEP-C0</td>
-            <td>$0.8826\pm0.0502$ (multi-domain joint, Paper 26 §3.5); $0.871$ (SNe-only $z_T=5$)</td>
+            <td>$0.0194$ ($z_T=0.50$, $\Delta\chi^2=-8.06$ on Pantheon+ + DESI DR2 BAO + Planck $\theta_*$)</td>
         </tr>
         <tr>
-            <td>$\epsilon_T^{\rm CMB}$</td>
-            <td>C0 background/acoustic diagnostic amplitude</td>
-            <td>TEP-C0</td>
-            <td>$-0.0015\pm0.0037$</td>
-        </tr>
-        <tr>
-            <td>$\epsilon_T^{\rm HC}$</td>
-            <td>Native hi_class homogeneous conformal amplitude</td>
+            <td>$\epsilon_{\rm diag}$</td>
+            <td>Model-independent high-$z$ homogeneous background-spline null diagnostic (subsumes retired $\epsilon_T^{\rm HC}$ and $\epsilon_T^{\rm CMB}$ labels)</td>
             <td>TEP-HC</td>
-            <td>$0.0043\pm0.0025$ (full high-$\ell$ likelihood)</td>
-        </tr>
-        <tr>
-            <td>$\epsilon_{\rm dyn}$</td>
-            <td>Dynamical temporal-horizon response</td>
-            <td>TEP-TH</td>
-            <td>Modulates late-time expansion</td>
+            <td>$0.0043\pm0.0025$ ($&lt;0.0087$ at 95% CL, full high-$\ell$ TTTEEE)</td>
         </tr>
         <tr>
             <td>$\epsilon_{\rm field}$</td>
-            <td>Primordial spectral-flow parameter constrained by $n_s$</td>
+            <td>Logarithmic horizon-roll slope $n_s - 1 = -2\epsilon_{\rm field}$ on Paper 0 Step 87's trajectory</td>
             <td>TEP-TH</td>
             <td>$0.01755$ (from $n_s=0.9649$)</td>
         </tr>
         <tr>
-            <td>$z_T^{\rm los}$</td>
-            <td>C0 line-of-sight supernova transport turnover</td>
+            <td>$z_T$</td>
+            <td>Late-time cosmic-web drift-turnover redshift scale (paired with $\epsilon_T$)</td>
             <td>TEP-C0</td>
-            <td>$5$ (conservative), $100$ (benchmark), free (broad)</td>
-        </tr>
-        <tr>
-            <td>$z_T^{\rm HC}$</td>
-            <td>Homogeneous/acoustic hi_class profile scale</td>
-            <td>TEP-HC</td>
-            <td>Fitted jointly with $\epsilon_T$</td>
+            <td>$0.50$ (joint Pantheon+ + DESI DR2 BAO + Planck $\theta_*$)</td>
         </tr>
         <tr>
             <td>$p$</td>
@@ -100,15 +82,15 @@
         </tr>
         <tr>
             <td>$r(k_{\rm pivot})$</td>
-            <td>Native tensor-to-scalar ratio at Planck pivot</td>
+            <td>Action-normalized tensor-to-scalar ratio at Planck pivot</td>
             <td>TEP-TH</td>
-            <td>$1.9\times10^{-9}$</td>
+            <td>$0$ (static $z_T=M_{\rm Pl}$ frame); $1.28\times 10^{-121}$ (Jordan conformal pump)</td>
         </tr>
         <tr>
             <td>$r_{\rm max}$</td>
-            <td>Maximum tensor-to-scalar ratio across transition profile</td>
+            <td>Maximum Planck-normalized tensor-to-scalar ratio across transition profile</td>
             <td>TEP-TH</td>
-            <td>$5.2\times10^{-7}$ (fiducial $p=0.1$); $6.1\times10^{-5}$ over all tested profiles $0\lt p\le1$</td>
+            <td>$0$ (static frame); $1.26\times 10^{-116}$ ($p=0.1$ pump), $\le 3.25\times 10^{-115}$ ($p\le\tfrac12$)</td>
         </tr>
         <tr>
             <td>$H_0$</td>
@@ -132,5 +114,5 @@
 </table>
 
 <p style="font-size:0.9em; color:#666; margin-top:1em;">
-    <strong>Note:</strong> Parameters with superscript labels ($^{\rm los}$, $^{\rm HC}$) are related projections of the same temporal sector but are not numerically interchangeable. The turnover scales $z_T^{\rm los}$ and $z_T^{\rm HC}$ describe different physical regimes; the amplitudes $\epsilon_T^{\rm los}$, $\epsilon_T^{\rm CMB}$, $\epsilon_T^{\rm HC}$, and $\epsilon_{\rm field}$ are constrained by different observables.
+    <em>Note:</em> Early-universe acoustics and CMB lensing operate at $\omega_{\rm cdm}=0$ with zero free $\epsilon$ parameters ($\omega_\phi=0.11815$; Paper 18 Step 21), leaving $\epsilon_T=0.0194$ ($z_T=0.50$) as the single physical late-time cosmic-web drift-turnover amplitude and $\epsilon_{\rm diag}$ as an optional high-$z$ homogeneous null-spline control.
 </p>

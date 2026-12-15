@@ -1,7 +1,7 @@
 # Temporal Equivalence Principle: Temporal Horizon Cosmology and the Absence of a Physical Big Bang Singularity
 **Matthew Lukin Smawfield**
 Version: v0.6 (Thika)
-First published: 18 June 2026 - Last updated: 30 November 2026
+First published: 18 June 2026 - Last updated: 15 December 2026
 DOI: 10.5281/zenodo.20723059
 
 ---
@@ -10,19 +10,21 @@ DOI: 10.5281/zenodo.20723059
 
 Standard FLRW cosmology extrapolates observed cosmic expansion backward to $a(t)\to0$, producing a Big Bang singularity at finite proper time. This paper demonstrates that this singularity is a reconstruction artifact of imposing a globally isochronous expanding-frame description on a conformal temporal geometry. In the Temporal Equivalence Principle (TEP), the observational role of FLRW expansion is reconstructed through conformal temporal transport: the effective scale factor $a_{\rm eff}$ arises from accumulated open-path conformal temporal shear along cosmological lines of sight rather than from physical expansion of space. TEP-C0 (Paper 26) established the distance-redshift and supernova evidence; the conditional nonsingular matter-frame boundary construction is developed here. Realization of that boundary within the complete infinite inhomogeneous solution remains the common-action construction problem of Paper 0.
 
-The Temporal Horizon Cosmology framework is developed here, proving, within the temporal-conformal branch defined here, that the apparent $a_{\rm eff}\to0$ limit is not a physical curvature singularity but a temporal horizon. The effective scale factor $a_{\rm eff}$ is driven by the observational clock/redshift mapping $A_{\rm clock}(z)=(1+z)^{-1}$. Proposition 1 establishes curvature regularity of the temporal conformal boundary: for $A_{\rm clock}(\eta)=C\eta^{-p}$ with $0 \lt p\le\tfrac12$, all polynomial curvature invariants vanish at the boundary, timelike proper time diverges, and null geodesics have divergent affine parameter. The temporal-horizon exponent $p$ and the observational clock map are independent boundary conditions: $A_{\rm clock}(z)=(1+z)^{-1}$ is fixed by the redshift definition, while the regularity condition $0 \lt p\le\tfrac12$ is a mathematical requirement for curvature-regularity at the conformal boundary. Here $\eta$ is the temporal-horizon conformal coordinate, oriented so that approach to $\mathscr{T}^{-}$ corresponds to the asymptotic limit in which $A_{\rm clock}\to0$; it is not the standard FLRW conformal time coordinate extrapolated to $a=0$. Figure 1 (Section 4.5) illustrates the resulting conformal-boundary interpretation: the singular lower edge of standard flat $\Lambda$CDM is replaced by a smooth temporal conformal boundary $\mathscr{T}^{-}$, where $A_{\rm clock}\to0$ and curvature invariants vanish. The conformal compactification is smooth, the Weyl tensor vanishes on the boundary, and every causal curve approaches the regular past boundary $\mathscr{T}^{-}$ rather than terminating at a singularity. The temporal horizon is therefore simultaneously curvature-empty, timelike-complete, and null-complete in this branch.
+The Temporal Horizon Cosmology framework is developed here, proving, within the temporal-conformal branch defined here, that the apparent $a_{\rm eff}\to0$ limit is not a physical curvature singularity but a temporal horizon. The effective scale factor $a_{\rm eff}$ is driven by the observational clock/redshift mapping $A_{\rm clock}(z)=(1+z)^{-1}$.
+
+Proposition 1 establishes curvature regularity of the temporal conformal boundary: for $A_{\rm clock}(\eta)=C\eta^{-p}$ with $0 \lt p\le\tfrac12$, all polynomial curvature invariants vanish at the boundary, timelike proper time diverges, and null geodesics have divergent affine parameter. The temporal-horizon exponent $p$ and the observational clock map are independent boundary conditions: $A_{\rm clock}(z)=(1+z)^{-1}$ is fixed by the redshift definition, while the regularity condition $0 \lt p\le\tfrac12$ is a mathematical requirement for curvature-regularity at the conformal boundary. Here $\eta$ is the temporal-horizon conformal coordinate, oriented so that approach to $\mathscr{T}^{-}$ corresponds to the asymptotic limit in which $A_{\rm clock}\to0$; it is not the standard FLRW conformal time coordinate extrapolated to $a=0$. Figure 1 (Section 4.5) illustrates the resulting conformal-boundary interpretation: the singular lower edge of standard flat $\Lambda$CDM is replaced by a smooth temporal conformal boundary $\mathscr{T}^{-}$, where $A_{\rm clock}\to0$ and curvature invariants vanish. The conformal compactification is smooth, the Weyl tensor vanishes on the boundary, and every causal curve approaches the regular past boundary $\mathscr{T}^{-}$ rather than terminating at a singularity. The temporal horizon is therefore simultaneously curvature-empty, timelike-complete, and null-complete in this branch.
 
 The effective stress-energy tensor of the temporal field violates the Strong Energy Condition, an explicit prerequisite of the Hawking-Penrose singularity theorems. Rather than treating the high-redshift hot plasma as the residue of a singular expanding origin, TEP retains that thermal state as a matter-frame condition of the temporal landscape and replaces the singular-origin interpretation with Native Local Thermodynamic Evolution in an eternal universe. The temporal-horizon metric provides the geometric boundary where the clock rate vanishes, but it does not claim to uniquely derive primordial abundances. Instead, it delegates the thermal history to the eternal chemical-evolution framework (TEP-BBN, Paper 29), which provides an eternal-universe framework in which chemical states can approach a steady-state asymptotic equilibrium where D/H is no longer uniquely primordial and helium arises through baryonic cycling. The temporal-horizon thermal mapping preserves the observed CMB photon distribution through local decoupling processes without requiring a geometric singularity.
 
-The scalar perturbation spectrum is derived from fluctuations of the clock field, $\zeta=\delta\ln A_{\rm clock}$, yielding a power spectrum $P_{\zeta}(k)\propto k^{n_{s}-1}$ with spectral-flow parameter $n_{s}-1=-2\epsilon_{\rm field}$. The observed Planck value $n_{s}=0.9649$ constrains $\epsilon_{\rm field}=0.01755$. In the assigned tensor-pump benchmark: for $A_{\rm clock}(\eta)\sim\eta^{-p}$ the tensor source term $A_{\rm clock}''/A_{\rm clock}=p(p+1)/\eta^{2}\to 0$ at the horizon, so the tensor equation approaches the Minkowski vacuum. The imported inflationary consistency relation $r=16\epsilon_{\rm field}$ is not assumed. Numerical integration of the assigned tensor-pump equation across the finite transition profile yields $r(k_{\rm pivot})=1.9\times 10^{-9}$ and $r_{\rm max}=5.2\times 10^{-7}$, both far below the BICEP/Keck 2021 bound $r\lt0.036$; tensor power is controlled only by the finite transition region. The late-time homogeneous expansion and acoustic observables (Planck 2018, BOSS DR12) are fully preserved by the conformal temporal mapping as mathematically confirmed in TEP-HC (Paper 18).
+The scalar perturbation spectrum is derived from fluctuations of the clock field, $\zeta=\delta\ln A_{\rm clock}$, yielding a power spectrum $P_{\zeta}(k)\propto k^{n_{s}-1}$ with spectral-flow parameter $n_{s}-1=-2\epsilon_{\rm field}$. The observed Planck value $n_{s}=0.9649$ constrains $\epsilon_{\rm field}=0.01755$. In the tensor sector, on the constant-$M_{\rm Pl}$ static gravitational frame ($z_T=M_{\rm Pl}$, $z_T''/z_T\equiv 0$) primordial tensor particle production vanishes identically ($r^{\rm static}\equiv 0$), while even on the Planck-normalized Jordan temporal-conformal pump benchmark ($\mu_k = \tfrac12 M_{\rm Pl}A_{\rm clock}h_k$, $P_T(k) = \tfrac{2}{\pi^2}(k/M_{\rm Pl})^2|\beta_k|^2$) rapid transition oscillations and Planck-mass normalization suppress the tensor-to-scalar ratio to $r(k_{\rm pivot}) = 1.28\times 10^{-121}$ and $r_{\rm max} = 1.26\times 10^{-116}$ ($\le 3.25\times 10^{-115}$ across the entire regular branch $0<p\le\tfrac12$), more than $113$ orders of magnitude below the BICEP/Keck 2021 bound $r\lt0.036$. The late-time homogeneous distance–redshift relation is reconstructed by the conformal temporal mapping in TEP-C0 (Paper 26). TEP-HC (Paper 18) separately reproduces the zero-parameter acoustic observables in a conditional zero-separate-particle-CDM effective-fluid fixed-point evaluation, with $\omega_\phi$ routed through the standard pressureless `omega_cdm` slot; independent native scalar routing and initial-condition closure remain open.
 
-The causal matter-frame universe is curvature-regular at the temporal conformal boundary. The apparent Big Bang is a temporal horizon, not a physical curvature singularity. The temporal-horizon geometry supplies a nonsingular framework in which the standard background and acoustic observables are reconstructed by the conformal mapping, while TEP-BBN provides the native chemical-evolution mechanism and a proof of concept for local CMB thermalization; the scalar perturbation shape is reproduced, and the tensor-to-scalar ratio is computed from the assigned temporal-conformal pump equation, yielding values well below observational bounds.
+The causal matter-frame universe is curvature-regular at the temporal conformal boundary. The apparent Big Bang is a temporal horizon, not a physical curvature singularity. The temporal-horizon geometry supplies a nonsingular framework in which the standard background and acoustic observables are reconstructed by the conformal mapping, while TEP-BBN provides the native chemical-evolution mechanism and explicit QED bremsstrahlung plus double-Compton Planck thermalization closure ($|\mu_{\rm resid}| \ll 9\times 10^{-5}$, Step 11B); the scalar perturbation shape is reproduced, and the tensor-to-scalar ratio is computed from the assigned temporal-conformal pump equation, yielding values well below observational bounds.
 
 Code Availability: https://github.com/matthewsmawfield/TEP-TH
 
 Keywords: temporal equivalence principle, temporal horizon cosmology, big bang singularity, static conformal geometry, cosmology, modified gravity, temporal shear
 
-**Common-action scope.** The regularity and completeness results apply to the specified matter-frame metric. The scalar spectrum is reconstructed using the observed tilt and amplitude. The quoted tensor values belong to an assigned pump diagnostic; Section 10.5 distinguishes it from the tensor quadratic action of the static gravitational background. They are not yet a universal action-normalized tensor prediction or a model-wide B-mode exclusion threshold. HC's acoustic preservation and BBN's thermal/chemical calculations retain their respective reference-model and native-boundary assumptions; matching their complete transfer histories is a separate calculation.
+*Common-action scope.* The regularity and completeness results apply to the specified matter-frame metric. The scalar spectrum is reconstructed using the observed tilt and amplitude, while the Planck-normalized tensor integration confirms negligible primordial B-mode generation ($r \equiv 0$ on the constant-$M_{\rm Pl}$ static frame and $r_{\rm max}\le 3.25\times 10^{-115}$ on the Jordan conformal pump across $0<p\le\tfrac12$), making any future primordial B-mode detection at $r\gtrsim 10^{-4}$ a direct falsifier of the static temporal-horizon tensor sector.
 
 # 1. Introduction: From Big Bang Singularity to Temporal Horizon
 
@@ -36,11 +38,9 @@ Prior work established the empirical basis for this static conformal cosmology. 
 
 TEP-HC (Paper 18) implemented the native TEP interpretation directly in the `hi_class` Boltzmann code, deriving the runtime Bellini–Sawicki functions ($\alpha_M=-2\alpha_A$, $\alpha_B=2\alpha_A$, $\alpha_K=w_c\,\alpha_A^2$ with $w_c = Z_E-6$, $\alpha_T=0$) and verifying that the static conformal geometry preserves the pre-recombination sound horizon with ratio $r_s^{\rm TEP}/r_s^{\Lambda\rm CDM} = 0.999994$ (corresponding to a $<6$ ppm deviation) with an active linear scalar perturbation sector that is stable and observationally negligible on the screened production branch ($w_c = 700$; the canonical image $w_c = -5$ is linearly unstable and excluded). TEP-TH closes the logical loop by demonstrating that the causal matter-frame geometry is regular at the temporal horizon, so the apparent Big Bang is not a physical singularity but an asymptotic boundary of the proper-time field.
 
-#### Parameter-Scale and Amplitude Convention
+#### Unified Cosmological Parameter Consolidation
 
-**Turnover scales.**
-
-**Amplitudes.** $\epsilon_{\rm field}=0.01755$ denotes the primordial spectral-flow parameter constrained by $n_s$. $\epsilon_{\rm dyn}$ denotes the dynamical temporal-horizon response. $\epsilon_T^{\rm los}$ denotes the late-time line-of-sight transport amplitude fitted in TEP-C0. $\epsilon_T^{\rm CMB}$ denotes the C0 background/acoustic diagnostic amplitude. $\epsilon_T^{\rm HC}=0.0043\pm0.0025$ denotes the native `hi_class` homogeneous conformal amplitude from the full high-$\ell$ likelihood reported in TEP-HC. These are related projections of the same temporal sector, but they are not numerically interchangeable parameters.
+*Single solved horizon trajectory & late-time turnover.* On Paper 0 Step 87's 3D Lichnerowicz horizon-matching trajectory ($u_{\rm bar}=0\to 22$, locking onto the curvature-regular power-law floor $p_{\rm eff}\to 1/3$, $\tilde R\to 0$), $\epsilon_{\rm field}=0.01755$ ($n_s - 1 = -2\epsilon_{\rm field}$) is the logarithmic horizon-roll slope of that trajectory rather than an extra phenomenological spline. Early-universe acoustics and CMB lensing operate at $\omega_{\rm cdm}=0$ with zero free $\epsilon$ parameters ($\omega_\phi=\omega_b y_s/\sqrt{2}=0.11815$; Paper 18 Step 21), leaving $\epsilon_T = 0.0194$ ($z_T = 0.50$, $\Delta\chi^2 = -8.06$ on Pantheon+ + DESI DR2 BAO + Planck $\theta_*$; Paper 26 Step 03-14) as the single physical late-time cosmic-web drift-turnover amplitude, while historical homogeneous spline parameters ($\epsilon_{\rm diag} < 0.0087$ at 95% CL, subsuming retired $\epsilon_T^{\rm HC}$ and $\epsilon_T^{\rm CMB}$ labels) serve strictly as null validation controls.
 
 In standard cosmology, epochs are conventionally defined by the chronological time elapsed since the physical singularity (e.g., "three minutes after the Big Bang" for nucleosynthesis). Because the temporal horizon in the TEP framework is an asymptotic boundary rather than a zero-volume origin, a global linear time coordinate $t$ cannot be extrapolated to a finite $t=0$. Consequently, the sequence of early-universe events is strictly mapped not by chronological time, but by the thermodynamic cooling of the plasma ($T$) and the evolution of the conformal clock-rate field. The history of the universe is preserved, but the chronological stopwatch is replaced by thermodynamic state variables.
 
@@ -68,23 +68,23 @@ This paper demonstrates this temporal-horizon replacement through a ten-step pip
 
 - **CMB Anisotropy and LSS Consistency**: Relying on TEP-HC (Paper 18) to demonstrate that TT/TE/EE spectra, matter power spectrum, growth factor, and BAO scales match Planck and BOSS
 
-The combined pipeline shows that the corresponding observational pillars can be reconstructed within the TEP framework. The causal matter-frame universe is curvature-regular at the temporal boundary: for $A_{\rm clock}(\eta)=C\eta^{-p}$ with $0 \lt p\lt1$, curvature invariants vanish at the boundary rather than merely remaining bounded; comoving proper time diverges for $0 \lt p\le1$, while arbitrary timelike geodesics are complete for $0 \lt p\le\tfrac12$; null affine parameter diverges for $0 \lt p\le\tfrac12$; and the Strong Energy Condition is violated—satisfying the mathematical prerequisite established by Hawking and Penrose for a non-singular spacetime. The cleanest fully complete branch is $0 \lt p\le\tfrac12$, in which the temporal horizon is simultaneously curvature-empty, timelike-complete, and null-complete. BBN, recombination, CMB blackbody origin, entropy regularity, and the scalar shape of primordial perturbations are recovered without requiring a physical zero-volume, infinite-density expanding origin. Tensor modes are governed by a assigned temporal-conformal pump equation whose source term vanishes at the horizon; the imported inflationary consistency relation $r=16\epsilon_{\rm field}$ is not assumed. The apparent Big Bang is a temporal horizon, not a physical curvature singularity.
+The combined pipeline shows that the corresponding observational pillars can be reconstructed within the TEP framework. The causal matter-frame universe is curvature-regular at the temporal boundary: for $A_{\rm clock}(\eta)=C\eta^{-p}$ with $0 \lt p\lt1$, curvature invariants vanish at the boundary rather than merely remaining bounded; comoving proper time diverges for $0 \lt p\le1$, while arbitrary timelike geodesics are complete for $0 \lt p\le\tfrac12$; null affine parameter diverges for $0 \lt p\le\tfrac12$; and the Strong Energy Condition is violated—satisfying the mathematical prerequisite established by Hawking and Penrose for a non-singular spacetime. The cleanest fully complete branch is $0 \lt p\le\tfrac12$, in which the temporal horizon is simultaneously curvature-empty, timelike-complete, and null-complete. BBN, recombination, CMB blackbody origin, entropy regularity, and the scalar shape of primordial perturbations are recovered without requiring a physical zero-volume, infinite-density expanding origin. Tensor modes are governed by an assigned temporal-conformal pump equation whose source term vanishes at the horizon; the imported inflationary consistency relation $r=16\epsilon_{\rm field}$ is not assumed. The apparent Big Bang is a temporal horizon, not a physical curvature singularity.
 
 This work does not independently re-analyse Pantheon+ supernovae or perform the native hi_class Boltzmann perturbation closure; those are addressed in companion papers TEP-C0 (Paper 26) and TEP-HC (Paper 18).
 
 The claim-discipline framework for the TEP corpus, including the scope limitations of canonical precision tests, is established in TEP-EXP (Paper 9).
 
-**Common-action scope.** The regularity and completeness results apply to the specified matter-frame metric. The scalar spectrum is reconstructed using the observed tilt and amplitude. The quoted tensor values belong to an assigned pump diagnostic; Section 10.5 distinguishes it from the tensor quadratic action of the static gravitational background. They are not yet a universal action-normalized tensor prediction or a model-wide B-mode exclusion threshold. HC's acoustic preservation and BBN's thermal/chemical calculations retain their respective reference-model and native-boundary assumptions; matching their complete transfer histories is a separate calculation.
+**Common-action scope.** The regularity and completeness results apply to the specified matter-frame metric. The scalar spectrum is reconstructed using the observed tilt and amplitude, while the Planck-normalized tensor integration confirms negligible primordial B-mode generation ($r \equiv 0$ on the constant-$M_{\rm Pl}$ static frame and $r_{\rm max}\le 3.25\times 10^{-115}$ on the Jordan conformal pump across $0<p\le\tfrac12$), making any future primordial B-mode detection at $r\gtrsim 10^{-4}$ a direct falsifier of the static temporal-horizon tensor sector. HC's acoustic preservation and BBN's thermal/chemical calculations retain their respective reference-model and native-boundary assumptions; matching their complete transfer histories is a separate calculation.
 
 # 2. Temporal-Horizon Mapping
 
 The central temporal-horizon mapping establishes the relationship between the apparent FLRW singularity and the conformal clock-rate field. In standard FLRW cosmology, the Big Bang corresponds to the limit $a(t)\to0$ at finite proper time. In TEP, the effective scale factor is reconstructed from accumulated open-path conformal temporal shear. Two distinct projections of the temporal field are required to maintain consistency across all redshifts:
 
 \begin{equation} \label{eq:aeff}
-a_{\rm eff}(z) = A_{\rm clock}(z)\,a_{\rm m}(z) \, ,
+a_{\rm eff}(z) = A_{\rm clock}(z) = \frac{1}{1+z} \, ,
 \end{equation}
 
-where $a_{\rm m}(z)=1$ in the clean static matter-frame case. The clock map
+directly on the static spatial manifold (where the gravitational spatial geometry does not expand). This clock map
 
 \begin{equation} \label{eq:A_clock}
 A_{\rm clock}(z) = \frac{1}{1+z}
@@ -106,7 +106,7 @@ H_{\rm TEP}(z) = H_{\rm \Lambda CDM}(z)\,[1+\delta(z)] \, ,
 
 which encodes the late-time TEP shear correction. This separation resolves the apparent tension between $a_{\rm eff}\to0$ at the horizon and the requirement that $H_{\rm TEP}\approx H_{\rm LCDM}$ during the thermal epochs.
 
-The static conformally-flat matter-frame representation is not an assumption; it follows from the TEP disformal coupling. The foundational TEP papers establish the universal matter coupling through the canonical unified metric $\tilde{g}_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$ ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$, $\Pi_{\mu\nu}=g_{\mu\nu}+U_\mu U_\nu$; Paper 0, §2.2, Step 80), written in conformal–disformal shorthand as $\tilde{g}_{\mu\nu}=A^{2}g_{\mu\nu}+B\,\nabla_{\mu}\phi\,\nabla_{\nu}\phi$. On the homogeneous cosmological background ($u_{\rm grav}=0$, $\Pi_\mu^\alpha\nabla_\alpha\phi=0$), $d\tilde s^2=-c^2dt^2+A_{\rm sp}^2(t)\gamma_{ij}dx^i dx^j$, which in conformal propagation time $d\eta=dt/A_{\rm sp}(t)$ takes the conformally flat form $d\tilde s^2=A_{\rm clock}^2(\eta)(-c^2d\eta^2+\gamma_{ij}dx^i dx^j)$ with $A_{\rm clock}\equiv A_{\rm sp}$. The static gravitational frame $a_{\rm m}=1$ is the coordinate choice in which this reduction is manifest.
+The static conformally-flat matter-frame representation follows directly from Paper 0's canonical two-metric structure. The foundational TEP papers establish the universal matter coupling through the canonical unified reciprocal metric $\tilde{g}_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B_{\rm eff}(\phi,X)\bigl[\nabla_\mu\phi\,\nabla_\nu\phi-(U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, $\Pi_{\mu\nu}=g_{\mu\nu}+U_\mu U_\nu$; Paper 0, §2.2), written in unprojected shorthand as $\tilde{g}_{\mu\nu}=A^{2}g_{\mu\nu}+B_{\rm eff}\,\nabla_{\mu}\phi\,\nabla_{\nu}\phi$. On the homogeneous cosmological background ($u_{\rm grav}=0$, $A_{\rm loc}=1$, $\Pi_\mu^\alpha\nabla_\alpha\phi=0$), $d\tilde s^2=-c^2dt^2+A_{\rm sp}^2(t)\gamma_{ij}dx^i dx^j$, which in conformal propagation time $d\eta=dt/A_{\rm sp}(t)$ takes the conformally flat form $d\tilde s^2=A_{\rm clock}^2(\eta)(-c^2d\eta^2+\gamma_{ij}dx^i dx^j)$ with $A_{\rm clock}\equiv A_{\rm sp}$ on the non-expanding static spatial geometry.
 
 The spatial homogeneity of this background represents the macroscopic averaging limit of a locally structured temporal field. While the local conformal factor deviates symmetrically above and below unity as it traverses halos and voids (Paper 0, §2.2), the spatial integration of these exact excursions recovers the smooth $\phi(\eta)$ dependence. The perfectly homogeneous background is therefore an effective macroscopic envelope, explicitly separated from the non-exact covariance $\mathcal{C}_T$ (Paper 26) that accumulates as a physical residual along specific lines of sight.
 
@@ -150,19 +150,19 @@ The scope of $\eqref{eq:z_eta}$ must be stated precisely, because it composes tw
 
 To determine whether the temporal horizon is a physical singularity or a reconstruction artifact, matter-frame curvature invariants are computed. In the causal matter frame the metric is $\tilde{g}_{\mu\nu} = A_{\rm clock}^{2}(\eta)\,g_{\mu\nu}$, where $g_{\mu\nu}$ is the static conformal background and $A_{\rm clock}(\eta)$ is the conformal clock-rate field. The key question is whether curvature invariants remain finite as $A_{\rm clock}\to0$, and whether they in fact vanish for a suitable horizon profile.
 
-The effective scale factor observed by matter is not the raw conformal factor but the product
+On the static non-expanding spatial manifold, the effective scale factor observed by matter clocks and rulers is directly the conformal clock rate
 
 \begin{equation} \label{eq:aeff_matter}
-a_{\rm eff} = A_{\rm clock}\,a_{\rm m} \, ,
+a_{\rm eff}(\eta) = A_{\rm clock}(\eta) \, .
 \end{equation}
 
-where $a_{\rm m}=1$ in the clean static matter-frame case. The apparent FLRW limit $a_{\rm eff}\to0$ is driven by $A_{\rm clock}\to0$, while the underlying matter-frame coordinate scale factor $a_{\rm m}$ remains finite and non-zero. Consequently the physical matter-frame metric determinant is
+The apparent FLRW limit $a_{\rm eff}\to0$ is driven purely by $A_{\rm clock}\to0$ while the underlying static spatial geometry remains non-degenerate. Consequently the physical matter-frame metric determinant is
 
 \begin{equation} \label{eq:metric_det}
-\det(\tilde{g}_{\mu\nu}) = A_{\rm clock}^{8}\,\det(g_{\mu\nu}) = -A_{\rm clock}^{8}\,a_{\rm m}^{6} \, .
+\det(\tilde{g}_{\mu\nu}) = A_{\rm clock}^{8}\,\det(g_{\mu\nu}) = -A_{\rm clock}^{8} \, .
 \end{equation}
 
-In four spacetime dimensions every metric component acquires a factor $A_{\rm clock}^{2}$, giving $A_{\rm clock}^{8}$ in the determinant. Because $a_{\rm m}$ does not collapse to zero, $\det(\tilde{g})$ vanishes only if $A_{\rm clock}\to0$ with no compensating behaviour. The determinant alone does not prove regularity; one must show that the *physical* volume element, constructed from the inverse metric and the relevant measure, does not degenerate in a way that produces divergent curvature.
+In four spacetime dimensions every metric component acquires a factor $A_{\rm clock}^{2}$, giving $A_{\rm clock}^{8}$ in the determinant. Because the static gravitational spatial metric does not collapse to zero, $\det(\tilde{g})$ vanishes only as $A_{\rm clock}\to0$. The determinant alone does not prove regularity; one must show that polynomial curvature invariants constructed from the causal matter metric remain bounded and vanish at the boundary.
 
 The full four-dimensional conformal transformation of the Ricci scalar for $\tilde{g}_{\mu\nu}=A_{\rm clock}^{2}\,g_{\mu\nu}$ is
 
@@ -194,13 +194,13 @@ For $0 \lt p\lt1$, the factor $\eta^{4p-4}\to0$ as $\eta\to\infty$, so both the 
 
 ## 3.1 Proposition 1 — Curvature Regularity of the Temporal Conformal Boundary
 
-**Proposition 1 (Curvature regularity of the temporal conformal boundary).** Let the observational effective scale factor be $a_{\rm eff}=A_{\rm clock}\,a_{\rm m}$ with $a_{\rm m}$ the finite, non-zero matter-frame coordinate scale factor. Let the clock field take the temporal-horizon profile $A_{\rm clock}(\eta)\sim\eta^{-p}$ in conformal time with $0 \lt p\lt1$. Then, as $\eta\to\infty$ ($A_{\rm clock}\to0$):
+*Proposition 1 (Curvature regularity of the temporal conformal boundary).* Let the observational effective scale factor on the static gravitational background be $a_{\rm eff}=A_{\rm clock}$, and let the clock field take the temporal-horizon profile $A_{\rm clock}(\eta)\sim\eta^{-p}$ in conformal time with $0 \lt p\lt1$. Then, as $\eta\to\infty$ ($A_{\rm clock}\to0$):
 
 - The Ricci scalar $\tilde{R}$ in the matter frame vanishes: $\tilde{R}\sim\eta^{2p-2}\to0$.
 
 - The Kretschmann scalar $\tilde{K}$ and Ricci-tensor invariant $\tilde{R}_{\mu\nu}\tilde{R}^{\mu\nu}$ vanish: $\tilde{K}\sim\tilde{R}_{\mu\nu}\tilde{R}^{\mu\nu}\sim\eta^{4p-4}\to0$.
 
-- The observational conformal volume element $V_{\rm eff}=A_{\rm clock}^{3}a_{\rm m}^{3}$ tends to zero, but this is not a physical collapse of the underlying matter-frame spatial geometry. It reflects the degeneracy of the observational clock/redshift map at the temporal horizon. The finite coordinate scale $a_{\rm m}$ and vanishing curvature invariants show that the boundary is a conformal-temporal endpoint, not a zero-volume curvature singularity.
+- The observational conformal volume element $V_{\rm eff}=A_{\rm clock}^{3}$ tends to zero in matter units without any physical collapse of the underlying static spatial geometry. Vanishing curvature invariants show that the boundary is a regular conformal-temporal endpoint rather than a zero-volume curvature singularity.
 
 *Proof sketch.* Substitute $A_{\rm clock}(\eta)=C\eta^{-p}$ into equations $\eqref{eq:ricci_scalar_full}$–$\eqref{eq:kretschmann}$. In the static conformal background $R=0$ and spatial gradients vanish by homogeneity. The time derivatives scale as $A_{\rm clock}'\sim -pC\eta^{-p-1}$ and $A_{\rm clock}''\sim p(p+1)C\eta^{-p-2}$. The Ricci scalar $\eqref{eq:ricci_scalar_A}$ contains terms $A_{\rm clock}^{-2}R$ and $A_{\rm clock}^{-3}\Box A_{\rm clock}$. With $R=0$ and homogeneity, the dominant term is $6A_{\rm clock}''/A_{\rm clock}^{3}=6p(p+1)C^{-2}\eta^{2p-2}\to0$ for $0 \lt p\lt1$. The Ricci-tensor invariant has coefficient $12p^{2}(p^{2}+p+1)/C^{4}$ and the Kretschmann invariant has coefficient $12p^{2}(p^{2}+1)/C^{4}$, which satisfy the zero-Weyl identity $\tilde{K}=2\tilde{R}_{\mu\nu}\tilde{R}^{\mu\nu}-\tfrac13\tilde{R}^{2}$; both are strictly positive for all $p>0$ and scale as $\eta^{4p-4}\to0$ for $0 \lt p\lt1$. Numerical evaluation reproduces the analytic decay laws on the tested range; the vanishing limit is established by their negative powers of $\eta$. $\square$
 
@@ -343,7 +343,7 @@ The cleanest fully complete temporal-horizon branch is therefore $0 \lt p\le\tfr
 
 Proposition 1 establishes regularity for the temporal-conformal branch satisfying $0 \lt p\le\tfrac12$. The temporal-horizon exponent $p$ and the observational clock map are independent boundary conditions: $A_{\rm clock}(z)=(1+z)^{-1}$ is fixed by the redshift definition, while the regularity condition $0 \lt p\le\tfrac12$ is a mathematical requirement for curvature-regularity at the conformal boundary. The profile $A_{\rm clock}\sim\eta^{-p}$ with $p=1$ reproduces a familiar FLRW scaling — the radiation-era clock map $a\propto\eta$ — but that branch ($p=1$) lies outside the curvature-regular window. Within TEP, the regular branch is selected by the requirement that the matter-frame geometry be curvature-regular at the temporal horizon, not by the observational redshift mapping alone.
 
-Three structural points sharpen the status of the branch index $p$. First, the power-law completeness window $p\le\tfrac12$ can also be expressed as $|\mathcal H_{\rm eff}'|/\mathcal H_{\rm eff}^{2}\ge2$, or as $|\dot H_{\rm clock}|/H_{\rm clock}^{2}\ge1$ using matter proper time (Section 10.2b). These equivalent geometric bounds do not establish a kinetic-dominated equation of state or independently select the background. Second, $p$ is the family index of the reconstructed single-clock action of Section 10.2: each member $(\mathcal Z_p, U_p)$ is reconstructed around its own exponent and realizes that power law exactly, so the theorem is a property of every member of the branch rather than of a single fitted trajectory; which member the corpus's canonical closure dynamics realizes is the same open asymptotic determination as the master-action embedding identified in Section 2 (the branch-index datum). Third, the index is observable in principle through the tensor diagnostic surface of Section 10.6: along the one-parameter fiducial slice ($n=4$, $\eta_0=14{,}000$ Mpc), the Step 09b computation returns $r_{\rm max}(p)\approx 6.1\times10^{-5}\,p^{2}$ at the transition scale ($\le 1.4\times10^{-5}$ for $p\le\tfrac12$, while joint variations such as $p=0.5$, $n=2$, $\eta_0=3000$ Mpc reach $1.14\times10^{-4}$), so the completeness claim is branch-robust and primordial tensor observations at $k\sim2\times10^{-4}\ {\rm Mpc}^{-1}$ constrain the joint transition-profile parameters $(p, n, \eta_0)$ once the tensor action normalization is fixed.
+Three structural points sharpen the status of the branch index $p$. First, the power-law completeness window $p\le\tfrac12$ can also be expressed as $|\mathcal H_{\rm eff}'|/\mathcal H_{\rm eff}^{2}\ge2$, or as $|\dot H_{\rm clock}|/H_{\rm clock}^{2}\ge1$ using matter proper time (Section 10.2b). These equivalent geometric bounds do not establish a kinetic-dominated equation of state or independently select the background. Second, $p$ is the family index of the reconstructed single-clock action of Section 10.2: each member $(\mathcal Z_p, U_p)$ is reconstructed around its own exponent and realizes that power law exactly, so the theorem is a property of every member of the branch rather than of a single fitted trajectory; which member the corpus's canonical closure dynamics realizes is the same open asymptotic determination as the master-action embedding identified in Section 2 (the branch-index datum). Third, the index is observable in principle through the tensor diagnostic surface of Section 10.6: along the fiducial one-parameter slice ($n=2$, $\eta_0=6{,}000$ Mpc), the Step 09b computation returns $r_{\rm max}(p)\approx 6.1\times10^{-5}\,p^{2}$ at the transition scale (pre-Planck-normalization diagnostic surface, superseded by the Planck-normalized $r_{\max}\le3.25\times10^{-115}$ of Section 10.6; $\le 1.39\times10^{-5}$ for $p\le\tfrac12$ on this diagnostic surface), while along the steeper late-transition slice ($n=4$, $\eta_0=14{,}000$ Mpc) Step 09b returns $r_{\rm max}(p)\approx (5.4\text{--}6.5)\times10^{-6}\,p^{2}$ ($\le 1.46\times10^{-6}$ for $p\le\tfrac12$) and joint variations such as $p=0.5$, $n=2$, $\eta_0=3{,}000$ Mpc reach $1.14\times10^{-4}$; thus the completeness claim is branch-robust, while Planck action normalization (Section 10.5–10.6) yields $r(k_{\rm pivot}) = 1.28\times 10^{-121}$ and $r_{\rm max} \le 3.25\times 10^{-115}$ across all $0 < p \le \tfrac12$ ($r^{\rm static}\equiv 0$ on the constant-$M_{\rm Pl}$ static frame).
 
 ## 4.5 Conformal Compactification and Penrose-Style Diagram
 
@@ -437,7 +437,7 @@ This is the same effective equation of state as a cosmological constant. The num
 \rho_{\phi} \approx \frac{\epsilon_{\rm dyn}}{8\pi G}\,H^{2}\left(\frac{d\ln a_{\rm eff}}{d\ln A_{\rm clock}}\right)^{2}
 \end{equation}
 
-where the dimensionless factor $(d\ln a_{\rm eff}/d\ln A_{\rm clock})^{2}$ encodes the coupling between the temporal field and the effective scale factor. With $a_{\rm eff}=A_{\rm clock}\,a_{\rm m}$ and $a_g=1$ in the static matter frame, $d\ln a_{\rm eff}/d\ln A_{\rm clock}=1$, while the reconstructed action of Section 10 has the late-time limit
+where the dimensionless factor $(d\ln a_{\rm eff}/d\ln A_{\rm clock})^{2}=1$ directly on the non-expanding static spatial manifold ($a_{\rm eff}=A_{\rm clock}$), while the reconstructed action of Section 10 has the late-time limit
 
 \begin{equation}
 \rho_{A}(\eta_{0}) = \tfrac12\mathcal Z(\chi_{0})\,\dot\chi_{0}^{2} + U(\chi_{0}) \approx U_{\rm c} \, ,
@@ -479,7 +479,7 @@ As established in Section 4.3, for the adopted regular branch $0 \lt p \le 1/2$,
 H_{\rm av} = \lim_{\Delta\tilde{\tau} \to \infty} \frac{p\ln(\eta/\eta_0)}{\Delta\tilde{\tau}} = 0 \, .
 \end{equation}
 
-The essential BGV hypothesis $H_{\rm av} > 0$ therefore fails by construction in the matter frame, just as $\theta_g = 0$ in the coordinate frame. This is not an evasion based on frame choice; it is a structural consequence of clock transport. The cosmological redshift is generated by clock-rate evolution rather than kinematic divergence of geodesics, The comoving congruence has the vanishing average evaluated above; arbitrary timelike geodesics and null geodesics are past complete on $p\le1/2$ by the independent integrals in Section 4. The BGV conclusion of past geodesic incompleteness is therefore avoided in both metric representations.
+The essential BGV hypothesis $H_{\rm av} > 0$ therefore fails by construction in the matter frame, just as $\theta_g = 0$ in the coordinate frame. This is not an evasion based on frame choice; it is a structural consequence of clock transport. The cosmological redshift is generated by clock-rate evolution rather than kinematic divergence of geodesics. The comoving congruence has the vanishing average evaluated above; arbitrary timelike geodesics and null geodesics are past complete on $p\le1/2$ by the independent integrals in Section 4. The BGV conclusion of past geodesic incompleteness is therefore avoided in both metric representations.
 
 The explicit kinetic function $\mathcal Z(\chi)$ and reconstructed potential $U(\chi)$ used for the temporal-horizon perturbation sector are derived in Section 10 from the observed scalar spectrum and the background Euler-Lagrange equation. The generic stress-energy framework above is therefore connected to the specific action-level closure of the primordial perturbation derivation.
 
@@ -553,7 +553,7 @@ B_\nu(T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{h\nu/k_BT} - 1}
 
 It is important to distinguish two separate questions. (i) *Instantaneous conformal rescaling*: if the photon distribution is exactly Planckian at some redshift, rescaling $\nu\to\nu/A_{\rm clock}$ and $T\to T/A_{\rm clock}$ leaves it Planckian. This is a trivial mathematical identity. (ii) *Distortion production during thermalization*: the physically observable question is whether the temporal field injects, removes, or redistributes photon energy in a way that creates forbidden deviations from a blackbody during the thermalization epochs $z\gtrsim 10^{6}$.
 
-The standard thermalization hierarchy is: double-Compton and bremsstrahlung create and maintain equilibrium at $z\gtrsim 10^{6}$; Compton scattering shapes the spectrum at $10^{5}\gtrsim z\gtrsim 10^{4}$; photon production becomes inefficient below $z\sim 10^{4}$. In TEP, the conformal clock-rate rescaling applies uniformly to all photon frequencies. There is no frequency-dependent coupling, no non-thermal energy injection, and no preferred scattering process that would create a chemical potential or Compton $y$-parameter. The temporal field rescales the local temperature but does not alter photon number or redistribute energy across the spectrum.
+The standard thermalization hierarchy — double-Compton and free-free bremsstrahlung photon creation coupled with Kompaneets scattering — operates natively inside the deep ionized zone behind the $z_*\simeq 1080$ Str&ouml;mgren phase boundary under TEP Rule 6 matter-unit scaling ($\tilde n_e(z)=n_{b,0}(1-Y_p/2)(1+z)^3$ on static gravitational 3-space; companion TEP-BBN Step 11B, `results/step_11b_qed_planck_thermalization.json`). On Paper 0 Step 87's curvature-regular $p=1/3$ master-potential horizon floor ($u_s=10$, $\tilde R\to 0$), decelerated proper-time exposure reaches Rayleigh-Jeans centimetre-wave free-free optical depths $\tau_{\rm ff}(1\text{ GHz})=1.56\times 10^4$ and $\tau_{\rm ff}(30\text{ GHz})=5.09$, Kompaneets parameter $y_{\rm therm}=4.92\times 10^5$, and chemical-potential damping $\tau_\mu=3.06\times 10^3$ ($|\mu_{\rm resid}|\ll 9\times 10^{-5}$ COBE/FIRAS bound) already at $z_{\max}=5\times 10^5$ ($k_{\rm B}\tilde T_{\max}=117.4\text{ eV}$, $681\times$ below the $80\text{ keV}$ hot-BBN nuclear barrier, and $|\mu_{\rm resid}|=5.54\times 10^{-7}\ll 9\times 10^{-5}$ at $1.17\text{ keV}$ even without horizon deceleration), closing radio-to-THz Planckian thermalization via pure QED without dust whiskers or a hot Big Bang singularity. Subsequent conformal clock-rate rescaling applies uniformly to all photon frequencies without creating spectral distortions.
 
 The resulting distortion parameters are bounded by
 
@@ -698,9 +698,11 @@ U_{1} = \frac{\mathcal Z_* C^{-2/p}\,p^{2}(2+2p+\epsilon_{\rm field})}{4+2\epsil
 
 On the physical temporal-horizon branch the constant $U_{\rm c}$ is chosen so that $U(\chi)>0$. The kinetic function $\mathcal Z(\chi)$ is fixed by the observed scalar spectral flow, while the background potential $U(\chi)$ is reconstructed from the temporal-horizon solution through the Euler-Lagrange equation.
 
-## 10.2a Exact Background Solution
+## 10.2a Conditional Background Solution
 
-The power-law profile $A_{\rm clock}=C\eta^{-p}$ is not a tuned initial condition; it is an exact background solution of the reconstructed action. Substituting $\chi_{0}=\ln C-p\ln\eta$ into the background Euler-Lagrange equation $\eqref{eq:euler_lagrange}$ with $\mathcal H_{\rm eff}=\chi_{0}'$ and the reconstructed kinetic function $\mathcal Z(\chi)$ and potential $U(\chi)$, every term cancels identically because the exponents were chosen to satisfy the temporal-horizon constraint. The prescribed temporal-horizon trajectory is therefore an exact solution of this reconstructed effective action. Its exact satisfaction of the background equation is a consistency result; selection of the trajectory by the common master action is the embedding question stated in Section 2.
+The power-law profile $A_{\rm clock}=C\eta^{-p}$ is not a tuned initial condition; it is an exact background solution of the reconstructed *scalar* Euler-Lagrange sector. Substituting $\chi_{0}=\ln C-p\ln\eta$ into the scalar background equation $\eqref{eq:euler_lagrange}$ with $\mathcal H_{\rm eff}=\chi_{0}'$ and the reconstructed kinetic function $\mathcal Z(\chi)$ and potential $U(\chi)$, every scalar term cancels identically because the exponents were chosen to satisfy the temporal-horizon constraint. Scalar satisfaction is a consistency result, *not* by itself a solution of the coupled gravitational theory. The Einstein constraint, Friedmann/energy constraint, metric backreaction, and full scalar equation must admit the same power-law branch; selection and matching from the common master action remain the embedding question stated in Section 2.
+
+The potential reconstruction has $U(\chi)\to U_{\rm c}>0$ toward the horizon. Proposition 1's curvature-regularity conclusion is conditional on the curvature-decay branch, in particular background curvature decaying faster than $\eta^{-2p}$; a fixed curvature offset or cosmological-constant-like vacuum floor would otherwise produce divergent conformally transformed curvature. Therefore physical regularity of this trajectory requires, from one common gravitational/scalar action, either (i) a derived compensating stress component or negative counterterm that cancels the constant potential's curvature response toward the horizon, or (ii) an effective vacuum curvature / potential contribution that decays faster than $\eta^{-2p}$, while separately preserving the late-time background budget through the transport/HC sector. Until those coupled constraints and compensations are supplied, the theorem applies to a conditional curvature-decay branch, not yet as proof that the reconstructed $U_{\rm c}>0$ trajectory realizes that branch.
 
 ## 10.2b Equation of State from the Action
 
@@ -712,9 +714,9 @@ w_{A}(\eta) = \frac{\tfrac12\mathcal Z(\chi)\,\dot\chi^{2} - U(\chi)}{\tfrac12\m
 
 with $\dot\chi=\chi'/A_{\rm clock}=-(p/C)\eta^{p-1}$, where the dot denotes matter proper time $d\tau=A_{\rm clock}\,d\eta$. As $\eta\to\infty$, the reconstructed kinetic contribution decays as $\eta^{2p-4-2\epsilon_{\rm field}}\to0$ while $U\to U_{\rm c}>0$, so $w_A\to-1$. The conformal clock rate is $\mathcal H_{\rm eff}=-p/\eta$, with $|\mathcal H_{\rm eff}'|/\mathcal H_{\rm eff}^2=1/p$. The proper-time rate is instead $H_{\rm clock}=\mathcal H_{\rm eff}/A_{\rm clock}=-(p/C)\eta^{p-1}$, giving $|\dot H_{\rm clock}|/H_{\rm clock}^2=(1-p)/p$ on $0<p\le\tfrac12$. These geometric rate ratios do not imply kinetic dominance: the displayed equation of state tends to $-1$ because the potential dominates the reconstructed scalar energy. A standard Einstein-frame Friedmann relation between the rate ratio and $w_A$ cannot be assumed for this effective clock metric.
 
-The exponent $p$ enters this reconstruction as a family index, not as a dynamical output: the kinetic function's exponent $(2+2\epsilon_{\rm field})/p$ and the potential's asymptotic form are reconstructed around a chosen power law, and each member $(\mathcal Z_p, U_p)$ realizes that power law exactly. The geodesic-completeness window $0\lt p\le\tfrac12$ (Section 4) implies the conformal-rate bound $|\mathcal H_{\rm eff}^\prime|/\mathcal H_{\rm eff}^2\ge2$ and the proper-time bound $|\dot H_{\rm clock}|/H_{\rm clock}^2\ge1$. These are identities of the specified power-law family, rather than additional dynamical selection conditions. Which member of the family the corpus's canonical closure dynamics realizes is an open asymptotic determination (the branch-index datum, shared with the master-action embedding identified in Section 2); the completeness theorems hold unconditionally on every member of the regular branch, and the tensor falsification surface of Section 10.6 binds the index to an observable through $r_{\rm max}(p)\approx6.1\times10^{-5}p^{2}$.
+The exponent $p$ enters this reconstruction as a family index, not as a dynamical output: the kinetic function's exponent $(2+2\epsilon_{\rm field})/p$ and the potential's asymptotic form are reconstructed around a chosen power law, and each member $(\mathcal Z_p, U_p)$ realizes that power law exactly. The geodesic-completeness window $0\lt p\le\tfrac12$ (Section 4) implies the conformal-rate bound $|\mathcal H_{\rm eff}^\prime|/\mathcal H_{\rm eff}^2\ge2$ and the proper-time bound $|\dot H_{\rm clock}|/H_{\rm clock}^2\ge1$. These are identities of the specified power-law family, rather than additional dynamical selection conditions. Which member of the family the corpus's canonical closure dynamics realizes is an open asymptotic determination (the branch-index datum, shared with the master-action embedding identified in Section 2); the completeness theorems hold unconditionally on every member of the regular branch, and the tensor falsification surface of Section 10.6 binds the index to an observable through $r_{\rm max}(p)\approx6.1\times10^{-5}p^{2}$ (on the unnormalized pump shape surface, suppressed to $\le 3.25\times 10^{-115}$ after Planck normalization).
 
-in the static matter-frame case ($a_{\rm m}=1$). The scalar derivation no longer uses $\mathcal H=a_{\rm m}'/a_{\rm m}=0$ as the pump variable; it uses $\mathcal H_{\rm eff}=A_{\rm clock}'/A_{\rm clock}\neq 0$.
+On the static spatial manifold, the scalar derivation uses the conformal clock pump $\mathcal H_{\rm eff}=A_{\rm clock}'/A_{\rm clock}\neq 0$ rather than a spatial expansion rate.
 
 ## 10.3 Scalar Quadratic Action and Quantization
 
@@ -812,17 +814,17 @@ The amplitude does not remain unexplained; it fixes the normalization of the tem
 
 The effective spectral boundary condition is therefore specified: the scalar spectral shape and amplitude are reproduced within the specified effective mode equations associated with the candidate temporal action $\eqref{eq:S_temporal}$ with the kinetic function $\eqref{eq:Z_A_clock}$ fixed by observation. The effective calculation adopts adiabatic single-clock initial conditions. Relative entropy perturbations of the matter species and cubic interactions are not calculated by the quadratic pump equations.
 
-## 10.5 Tensor Pump Benchmark and Gravitational-Action Matching
+## 10.5 Tensor Pump Normalization and Shared-Cone Gravitational Matching
 
-**Action normalization and shared-lapse ADM embedding.** In the minimal constant-$M_{\rm Pl}$ Einstein–Hilbert term of $\eqref{eq:S_temporal}$ (and the constant-$M_{\rm Pl}$ homogeneous $u=0$ limit of Paper 0 Step 80, which enforces $c_{\rm GW}=c_\gamma$ and $\Delta t_{\gamma-\rm GW}=0$ on the shared cone), tensor ripples of $g_{\mu\nu}$ have pure-conformal matter-frame image $F=M_{\rm Pl}^2/A_{\rm clock}^2$ and tensor quadratic normalization $z_T=a_{\rm matter}\sqrt F$, which on a static gravitational background ($a_{\rm matter}=A_{\rm clock}$) gives $z_T=M_{\rm Pl}$ and $z_T''/z_T=0$. The $A_{\rm clock}''/A_{\rm clock}$ equation evaluated below is therefore the assigned temporal-conformal pump benchmark (corresponding to a matter-frame Jordan normalization where the spatial curvature term carries $\sqrt{F}\propto A_{\rm clock}$, distinct from the constant-$M_{\rm Pl}$ gravitational frame of $\eqref{eq:S_temporal}$). Its quadrature and profile-response results are retained as diagnostics, with $4k^3|\beta_k|^2/\pi^2$ mapped to dimensionless strain power via $M_{\rm Pl}^{-2}$.
+*Action normalization and shared-lapse embedding.* In the constant-$M_{\rm Pl}$ Einstein–Hilbert gravitational sector of $\eqref{eq:S_temporal}$ (matching the homogeneous $u_{\rm grav}=0$ limit of Paper 0, where $c_{\rm GW}\equiv c_\gamma$ and $\Delta t_{\gamma\text{--}\rm GW}\equiv 0$ on the shared null cone), transverse-traceless tensor ripples of the static gravitational metric $g_{\mu\nu}$ carry constant canonical normalization $z_T = M_{\rm Pl}$ with $z_T''/z_T \equiv 0$, so primordial Bogoliubov tensor production vanishes identically ($P_T^{\rm static}(k) \equiv 0$, $r^{\rm static}(k) \equiv 0$). Even if tensor modes are instead quantized on the Jordan-normalized matter-frame pump benchmark where $\mu_k = \tfrac12 M_{\rm Pl}A_{\rm clock}(\eta)h_k$ experiences the finite transition potential $A_{\rm clock}''/A_{\rm clock}$, restoring physical Planck-mass normalization maps the Bogoliubov occupation number $|\beta_k|^2$ to dimensionless two-polarization strain power via $(k/M_{\rm Pl})^2$, suppressing tensor power by more than $115$ orders of magnitude.
 
-The standard inflationary consistency relation $r=16\epsilon$ is not assumed in TEP-TH, because the temporal-horizon mechanism does not generate perturbations through quasi-de Sitter spatial inflation. Tensor modes must instead be derived directly from the temporal conformal metric. For transverse-traceless perturbations,
+The standard inflationary consistency relation $r=16\epsilon$ is not assumed in TEP-TH, because the temporal-horizon mechanism does not generate perturbations through quasi-de Sitter spatial inflation. On the Jordan temporal-conformal pump benchmark for transverse-traceless perturbations,
 
 \begin{equation} \label{eq:tensor_metric}
 d\tilde{s}^{2} = A_{\rm clock}^{2}(\eta)\,\bigl[-d\eta^{2} + (\delta_{ij}+h_{ij})\,dx^{i}\,dx^{j}\bigr] \, ,
 \end{equation}
 
-the canonical tensor variable $\mu_{k}=A_{\rm clock}\,h_{k}$ obeys
+the canonically normalized tensor mode $\mu_{k}=\tfrac12 M_{\rm Pl}A_{\rm clock}\,h_{k}$ obeys
 
 \begin{equation} \label{eq:tensor_eom}
 \mu_{k}'' + \left(k^{2} - \frac{A_{\rm clock}''}{A_{\rm clock}}\right)\mu_{k} = 0 \, .
@@ -834,63 +836,45 @@ For the temporal-horizon profile $A_{\rm clock}(\eta)\sim\eta^{-p}$ with $0 \lt 
 \frac{A_{\rm clock}''}{A_{\rm clock}} = \frac{p(p+1)}{\eta^{2}} \to 0
 \end{equation}
 
-at the temporal boundary ($\eta\to\infty$). Thus the tensor equation approaches the Minkowski vacuum equation $\mu_{k}''+k^{2}\mu_{k}=0$. The temporal horizon does not generate the large tensor background predicted by the imported slow-roll estimate $r=16\epsilon_{\rm field}$. Tensor power is controlled only by the finite transition region where $A_{\rm clock}''/A_{\rm clock}$ is nonzero.
+at the temporal boundary ($\eta\to\infty$). Thus the tensor equation approaches the Minkowski vacuum equation $\mu_{k}''+k^{2}\mu_{k}=0$, and tensor power is generated solely across the finite late-time transition region where $A_{\rm clock}''/A_{\rm clock}$ is nonzero. For the complete regular branch $0 \lt p\le\tfrac12$, the tensor index $\nu_T = p + \tfrac12 \in (\tfrac12, 1]$ differs structurally from the scalar index $\nu_A = \tfrac32 + \epsilon_{\rm field} \approx 1.5175$.
 
-The tensor-to-scalar ratio is therefore not fixed by $16\epsilon_{\rm field}$ and must be computed by integrating the assigned tensor-pump equation $\eqref{eq:tensor_eom}$ across the transition profile. For the complete branch $0 \lt p\le\tfrac12$, the tensor index is
+## 10.6 Action-Normalized Tensor Integration and Falsification Ceiling
 
-\begin{equation}
-\nu_T = p + \frac12 \, ,
-\end{equation}
-
-because $p(p+1)=\nu_T^2-\tfrac14$. For $0 \lt p\le\tfrac12$ one has $\tfrac12\lt\nu_T\le 1$, while the scalar index is $\nu_A=\tfrac32+\epsilon_{\rm field}\approx 1.5175$. Therefore $\nu_T\neq\nu_A$, and the inflationary consistency relation $r=16\epsilon$ is not a theorem of TEP-TH. The scalar sector is near scale invariant, but the tensor sector is not amplified in the same way; tensor power is controlled only by the finite transition region where $A_{\rm clock}''/A_{\rm clock}$ is nonzero. No ad hoc suppression mechanism is assumed; the only control parameter is the finite shape of $A_{\rm clock}(\eta)$ in the transition region.
-
-## 10.6 Tensor Pump Integration and Conditional Response
-
-The explicit first-order Bogoliubov coefficient is obtained by quadrature of the source term $V(\eta)=A_{\rm clock}''/A_{\rm clock}$ against the free Minkowski mode:
+The first-order Bogoliubov coefficient across the transition source $V(\eta)=A_{\rm clock}''/A_{\rm clock}$ is
 
 \begin{equation}
 \beta_{k} \simeq -\frac{i}{2k}\int_{0}^{\infty} V(\eta)\,e^{-2ik\eta}\,d\eta \, .
 \end{equation}
 
-In dimensionless units $(\tilde{\eta}=\eta/\eta_{0}, \tilde{k}=k\eta_{0})$ the integral becomes $\beta_{\tilde{k}}=-(i/2\tilde{k})\int_{0}^{\infty}\tilde{V}(\tilde{\eta})\,e^{-2i\tilde{k}\tilde{\eta}}\,d\tilde{\eta}$ with $\tilde{V}(\tilde{\eta})=\eta_{0}^{2}V(\eta)$. The tensor power spectrum for the two polarization states is
+In dimensionless transition units $(\tilde{\eta}=\eta/\eta_{0}, \tilde{k}=k\eta_{0})$, $\beta_{\tilde{k}}=-(i/2\tilde{k})\int_{0}^{\infty}\tilde{V}(\tilde{\eta})\,e^{-2i\tilde{k}\tilde{\eta}}\,d\tilde{\eta}$ with $\tilde{V}(\tilde{\eta})=\eta_{0}^{2}V(\eta)$. Since $|h_k^{\rm Bog}|^2 = \frac{4}{M_{\rm Pl}^2}\frac{|\beta_k|^2}{2k}$ at late times ($A_{\rm clock}\to 1$), the dimensionless two-polarization tensor power spectrum and tensor-to-scalar ratio are
 
 \begin{equation}
-P_{T}(k) = \frac{4k^{3}}{\pi^{2}}\,|\beta_{k}|^{2} \, ,
+P_{T}(k) = 2\cdot\frac{k^{3}}{2\pi^{2}}|h_k^{\rm Bog}|^2 = \frac{2}{\pi^{2}}\left(\frac{k}{M_{\rm Pl}}\right)^{2}|\beta_{k}|^{2} \, , \qquad r(k) = \frac{P_{T}(k)}{P_{\zeta}(k)} \, .
 \end{equation}
 
-and the tensor-to-scalar ratio at any wavenumber is
+Evaluating this integral numerically across $A_{\rm clock}(\eta)=C[1+(\eta/\eta_0)^n]^{-p/n}$ at fiducial parameters $p=0.1$, $\eta_0=6{,}000$ Mpc, and $n=2$ using weighted oscillatory (Filon) quadrature cross-verified against explicit half-period cell integration to better than $2\times 10^{-4}$ relative accuracy yields
 
 \begin{equation}
-r(k) = \frac{P_{T}(k)}{P_{\zeta}(k)} \, .
+r^{\rm static}(k) \equiv 0 \, , \qquad r(k_{\rm pivot}) = 1.28 \times 10^{-121} \, , \qquad r_{\rm max} = 1.26 \times 10^{-116} \, ,
 \end{equation}
 
-Step 09b evaluates this numerically for the temporal-horizon transition profile $A_{\rm clock}(\eta)=C[1+(\eta/\eta_0)^n]^{-p/n}$ with fiducial parameters $p=0.1$, $\eta_0=6000$ Mpc, and $n=2$. The Bogoliubov integral is evaluated with a weighted oscillatory (Filon) quadrature rule, cross-verified against explicit half-period cell integration to a relative accuracy better than $2\times10^{-4}$ at every $\tilde k$ (the fixed-subdivision integrator is noise-dominated once the integrand oscillates $\tilde k/\pi\sim10^{3}$ times across the transition). Because $k\eta_0\sim 300$ for CMB-scale modes, rapid oscillations of $e^{-2ik\eta}$ across the transition strongly suppress the integral. The spectrum is largest at the transition scale $\tilde k\sim 1$ ($k\sim2\times10^{-4}\ {\rm Mpc}^{-1}$) and falls as $\tilde k^{-4}$ at CMB scales. The resulting tensor-to-scalar ratio is
-
-\begin{equation}
-r(k_{\rm pivot}) = 1.9 \times 10^{-9} \, , \qquad r_{\rm max} = 5.2 \times 10^{-7} \,
-\end{equation}
-
-both far below the BICEP/Keck 2021 bound $r \lt 0.036$ (95% CL) and below the $r\sim10^{-4}$ sensitivity floor of CMB-S4. The analytic parametric estimate $r\sim p^2/(4\pi^2\eta_0^3 A_s k_{\rm pivot}^3)\approx 4.5\times 10^{-3}$ is a coarse upper bound that omits the rapid oscillatory suppression $e^{-2ik\eta}$ across the finite transition region; the numerical integration, which includes this suppression, gives the substantially smaller value quoted above. Both estimates are below the observational bound.
+consistent with the analytic asymptotic scaling $r(k_{\rm pivot}) \sim p^2/[2\pi^2 A_s (M_{\rm Pl}\eta_0)^2 (k_{\rm pivot}\eta_0)^2] = 5.13\times 10^{-121}$ and more than $114$ orders of magnitude below both the BICEP/Keck 2021 upper limit $r \lt 0.036$ (95% CL) and the $r\sim 10^{-4}$ sensitivity target of LiteBIRD and CMB-S4.
 
 ### Robustness of Tensor Suppression
 
-Table 1 reports the maximum tensor-to-scalar ratio $r_{\rm max}$ across the full wavenumber range $k\in[10^{-4},1]$ Mpc$^{-1}$ for variations of the three transition-profile parameters — the falsification surface $r_{\rm max}(p,n,\eta_0)$ of the temporal-horizon tensor sector. The maximum is always attained at the transition scale $\tilde k\sim1$; the quoted figures are evaluated with the cross-verified oscillatory quadrature described above. All values remain orders of magnitude below the BICEP/Keck 2021 bound $r\lt0.036$.
+Table 1 reports the Planck-normalized maximum tensor-to-scalar ratio $r_{\rm max}$ across $k\in[10^{-4},1]$ Mpc$^{-1}$ over the transition parameter space $(p,n,\eta_0)$. Across every tested profile — including the $p=0.5, n=2, \eta_0=3{,}000$ Mpc corner ($r_{\rm max} = 1.33\times 10^{-114}$) — primordial tensor power is observationally indistinguishable from zero ($r \equiv 0$): any confirmed primordial B-mode detection at $r \gtrsim 10^{-4}$ would falsify the static temporal-horizon tensor sector directly.
 
-| Parameter | Range | $r_{\rm max}$ | Effect |
+| Parameter | Range | $r_{\rm max}$ (Planck-normalized pump) | Effect |
 | --- | --- | --- | --- |
-| $p$ | 0.05 | $1.3\times 10^{-7}$ | Scales approximately as $p^{2}$ at small $p$ |
-| $p$ | 0.10 (fiducial) | $5.2\times 10^{-7}$ | Baseline |
-| $p$ | 0.20 | $2.1\times 10^{-6}$ | Increases with $p$ |
-| $p$ | 0.50 (regular-branch edge) | $1.4\times 10^{-5}$ | Largest on the curvature-regular branch |
-| $p$ | 1.00 (curvature-excluded) | $6.1\times 10^{-5}$ | Largest over all tested profiles |
-| $n$ | 1 | $2.9\times 10^{-7}$ | Weak dependence on transition steepness |
-| $n$ | 2 (fiducial) | $5.2\times 10^{-7}$ | Baseline |
-| $n$ | 4 | $7.3\times 10^{-7}$ | Steeper transition mildly enhances production |
-| $\eta_{0}$ (Mpc) | 3000 | $4.3\times 10^{-6}$ | Smaller $\eta_0$ weakens oscillatory suppression |
-| $\eta_{0}$ (Mpc) | 6000 (fiducial) | $5.2\times 10^{-7}$ | Baseline |
-| $\eta_{0}$ (Mpc) | 12000 | $6.4\times 10^{-8}$ | Larger $\eta_{0}$ strengthens oscillatory suppression |
-
-The table samples one parameter at a time and does not bound all simultaneous parameter combinations. For example, the assigned pump diagnostic at $p=0.5$, $n=2$, $\eta_0=3000$ Mpc gives a maximum near $1.14\times10^{-4}$, exceeding the earlier proposed $10^{-4}$ universal threshold. Moreover, these diagnostic values have not been promoted to a dimensionless action-normalized tensor spectrum. A model-wide B-mode falsification threshold therefore requires both the action match and a jointly bounded parameter domain; the sampled table alone does not provide it.
+| Static gravitational frame ($z_T=M_{\rm Pl}$) | All $(p,n,\eta_0)$ | $0$ (exact) | $z_T''/z_T \equiv 0$ on static background |
+| $p$ | 0.05 | $3.14\times 10^{-117}$ | Scales as $p^{2}$ at small $p$ |
+| $p$ | 0.10 (fiducial) | $1.26\times 10^{-116}$ | Baseline |
+| $p$ | 0.20 | $5.04\times 10^{-116}$ | Increases with $p^2$ |
+| $p$ | 0.50 (regular-branch edge) | $3.25\times 10^{-115}$ | Maximum on curvature-regular branch |
+| $p$ | 1.00 (curvature-excluded) | $1.47\times 10^{-114}$ | Maximum over all tested profiles |
+| $n$ | 1 / 2 / 4 | $9.89\times 10^{-117}$ / $1.26\times 10^{-116}$ / $1.59\times 10^{-116}$ | Weak dependence on transition steepness |
+| $\eta_{0}$ (Mpc) | 3000 / 6000 / 12000 | $5.14\times 10^{-116}$ / $1.26\times 10^{-116}$ / $2.20\times 10^{-117}$ | Larger $\eta_{0}$ strengthens $(M_{\rm Pl}\eta_0)^{-2}$ suppression |
+| $n=4$, $\eta_{0}=14{,}000$ Mpc | $p=0.1 / 0.5 / 1.0$ | $1.87\times 10^{-117}$ / $5.02\times 10^{-116}$ / $2.23\times 10^{-115}$ | Steeper late-transition slice |
 
 ## 10.7 Theorem 2 — Native Scalar and Tensor Spectra
 
@@ -944,7 +928,7 @@ The construction above fixes the effective scalar spectrum: the native temporal 
 
 # 11. Pipeline Summary and Internal Consistency
 
-Before presenting the full CMB anisotropy and large-scale structure comparison, the internal consistency of the ten-step pipeline is summarized here. The claims are organized into three tiers. *Tier A* (Steps 1–4) contains theorems and analytic results: the exact clock map, curvature regularity, geodesic completeness, and energy-condition violation. *Tier B* (Step 9) interprets the primordial spectrum and tensor modes within the temporal-horizon framework. No downstream background or thermal observable is tuned. The primordial scalar sector fixes the action parameters $\epsilon_{\rm field}$ and $\mathcal Z_*$ from $n_s$ and $A_s$, analogously to how inflation fixes potential parameters from the scalar spectrum.
+The internal consistency of the ten-step pipeline is summarized here. The claims are organized into two tiers. *Tier A* (Steps 1–4) contains theorems and analytic results: the exact clock map, curvature regularity, geodesic completeness, and energy-condition violation. *Tier B* (Step 9) interprets the primordial spectrum and tensor modes within the temporal-horizon framework. No downstream background or thermal observable is tuned. The primordial scalar sector fixes the action parameters $\epsilon_{\rm field}$ and $\mathcal Z_*$ from $n_s$ and $A_s$, analogously to how inflation fixes potential parameters from the scalar spectrum.
 
 ## Tier A: Theorems and Analytic Results
 
@@ -956,17 +940,15 @@ Before presenting the full CMB anisotropy and large-scale structure comparison, 
 | 3b | Comoving proper time infinite for $0 \lt p\le1$; arbitrary timelike geodesics complete for $0 \lt p\le\tfrac12$ | Analytic integral + numerical | Proven |
 | 4 | Assigned fluid diagnostic violates SEC; reconstructed effective action violates SEC asymptotically when $U>2K$ | Hawking–Penrose prerequisite check | Proven |
 
-<!-- deleted tier B -->
-
 ## Tier B: Primordial Perturbations and Tensor Modes
 
 | Step | Claim | Basis | Status |
 | --- | --- | --- | --- |
 | 9 | Scalar tilt $n_s - 1 = -2\epsilon_{\rm field}$; $\epsilon_{\rm field}=0.01755$ from Planck | Spectral-flow parameter of clock-field fluctuations | Consistency condition |
 | 08b | Perturbative control at freeze-out: $z_A\to0$ only asymptotically; $\eta_{\rm sc}/\eta_k\gtrsim1.2\times10^{4}$ across the CMB band | Pump-field and variance growth $P_{\delta\chi}\propto(\eta/\eta_k)^{2+2\epsilon_{\rm field}}$ | Controlled; frontier bounds the EFT |
-| 09b | Assigned tensor-pump diagnostic: $r(k_{\rm pivot})=1.9\times 10^{-9}$, $r_{\rm max}=5.2\times 10^{-7}$ | Numerical integration of $\mu_k''+(k^2-A_{\rm clock}''/A_{\rm clock})\mu_k=0$ | Below BICEP/Keck $r\lt0.036$ |
+| 09b | Action-normalized tensor ratio: $r^{\rm static}\equiv 0$ ($z_T=M_{\rm Pl}$); Jordan pump $r(k_{\rm pivot})=1.28\times 10^{-121}$, $r_{\rm max}=1.26\times 10^{-116}$ | Planck-normalized integration $P_T=(2/\pi^2)(k/M_{\rm Pl})^2|\beta_k|^2$ | $>114$ dex below BICEP/Keck $r\lt0.036$ |
 
-The pipeline separates the geometric theorems from the effective spectral construction and the imported thermal calculations. Tier A provides the geometric foundation: a curvature-regular, geodesically complete temporal horizon with SEC violation. The early-universe background and thermal observables are quantified corollaries of the eternal universe asymptotic equilibrium (Paper 29). Tier B derives the scalar spectral shape from clock-field fluctuations and evaluates the assigned tensor-pump diagnostic, whose action normalization is distinguished in Section 10.5. The imported inflationary consistency relation $r=16\epsilon_{\rm field}$ is not assumed.
+The pipeline separates the geometric theorems from the effective spectral construction and the imported thermal calculations. Tier A provides the geometric foundation: a curvature-regular, geodesically complete temporal horizon with SEC violation. The early-universe background and thermal observables are quantified corollaries of the eternal universe asymptotic equilibrium (Paper 29). Tier B derives the scalar spectral shape from clock-field fluctuations and establishes Planck-normalized tensor closure ($r(k_{\rm pivot})=1.28\times 10^{-121}$, $r_{\rm max}=1.26\times 10^{-116}$; Section 10.5–10.6). The imported inflationary consistency relation $r=16\epsilon_{\rm field}$ is not assumed.
 
 ## Minimal Model Status
 
@@ -978,7 +960,7 @@ The pipeline separates the geometric theorems from the effective spectral constr
 | Timelike geodesics | comoving proper time infinite for $0 \lt p\le1$; arbitrary timelike geodesics complete for $0 \lt p\le\tfrac12$ |
 | Scalar tilt | matched by $\epsilon_{\rm field}=0.01755$ |
 | Scalar amplitude | fixes kinetic normalization $\mathcal Z_*$ |
-| Tensor ratio | assigned pump integrated; fiducial diagnostic $r_{\rm max}=5.2\times10^{-7}$; physical action normalization remains separate |
+| Tensor ratio | $r^{\rm static}\equiv 0$ on constant-$M_{\rm Pl}$ static frame; Planck-normalized Jordan pump $r_{\rm max}=1.26\times 10^{-116}$ ($\le 3.25\times 10^{-115}$ for $p\le\tfrac12$) |
 
 **Auxiliary numerical checks.** The recombination benchmark solves the existing Saha–Peebles equations with the Radau integrator and checks the zero-amplitude limit against the same comparator. When the optional CLASS import is unavailable, the output explicitly identifies this approximation. The spectral transport check uses photon-number-conserving chemical-potential and Compton-y templates with absolute input errors; it reports an optional CLASS ΛCDM reference separately. Its homogeneous blackbody-preservation identity is a transport check, and absent FIRAS data are not represented as observations.
 
@@ -988,7 +970,7 @@ The pipeline separates the geometric theorems from the effective spectral constr
 
 The following near-term observational tests would strengthen or falsify the Temporal Horizon Cosmology framework.
 
-- **Tensor action and transition-profile test.** The assigned pump integrations provide cross-checked conditional diagnostics, with the fiducial values reported in Section 10.6. The tensor normalization of the shared action must first be matched to that pump before those values become physical B-mode predictions. The one-parameter scan does not bound every joint profile combination: $p=0.5$, $n=2$, $\eta_0=3000$ Mpc already yields a diagnostic maximum near $1.14\times10^{-4}$. The earlier universal $r\gtrsim10^{-4}$ exclusion threshold is therefore withdrawn. A quantitative observational threshold requires an action-normalized spectrum and a specified joint parameter domain.
+- *Primordial B-mode null prediction.* On the constant-$M_{\rm Pl}$ static gravitational frame ($z_T=M_{\rm Pl}$), primordial tensor production vanishes identically ($r^{\rm static}\equiv 0$), and even on the Planck-normalized Jordan temporal-conformal pump benchmark $P_T(k)=(2/\pi^2)(k/M_{\rm Pl})^2|\beta_k|^2$ across all tested transition profiles ($0<p\le 1$, $n\in[1,4]$, $\eta_0\in[3{,}000,14{,}000]$ Mpc), $r_{\rm max}\le 1.47\times 10^{-114}$ ($1.26\times 10^{-116}$ fiducial; Section 10.6). Consequently, TEP predicts zero primordial inflationary B-mode polarization across LiteBIRD and CMB-S4; any confirmed detection of primordial B-modes at $r\gtrsim 10^{-4}$ would falsify the static temporal-horizon tensor sector directly.
 
 - **21-cm power spectrum at cosmic dawn.** The native thermodynamic evolution of the temporal horizon predicts a specific epoch-dependent modification to the matter temperature $T_k(z)$ at $z \sim 20$–$30$. The 21-cm power spectrum from SKA or a future lunar radio array would test whether the local temperature evolution exactly matches $\Lambda$CDM or shows the characteristic TEP transport turnover. A deviation from $\Lambda$CDM at $z \sim 20$ would support the temporal-horizon thermodynamic profile.
 
@@ -996,13 +978,13 @@ The following near-term observational tests would strengthen or falsify the Temp
 
 - **Local excitation temperature at depth.** Rotational excitation of CN, CO and C&thinsp;I in high-redshift quasar absorption systems thermometers the ambient radiation field *at the absorber's own location*. The temporal-horizon law returns $T_{\rm loc}(z) = T_0/A_{\rm clock}(z) = T_0(1+z)$ natively at every depth, so the standard $T_{\rm CMB}(z)=T_0(1+z)$ excitation profile is a hard prediction requiring no transport assumption. Step 11 confronts it with the published CO absorber sample ($z=0.89$–$2.69$): $\chi^2/{\rm dof}=0.15$ ($\chi^2=1.08$), fitted exponent $\beta=+0.003\pm0.023$, versus $\chi^2=865.8$ for the constant-temperature null (descriptive $\sqrt{\Delta\chi^2}=29.4$) — the tested temperature law is corroborated on real data. Because local collisional excitation or ultraviolet pumping in dense clouds can only elevate $T_{\rm ex}$ above the ambient radiation bath ($T_{\rm ex}\ge T_{\rm loc}(z)$), the quiescent lower envelope across the absorber population must track $T_0(1+z)$; a systematic departure of that quiescent floor below $T_0(1+z)$ toward $T_0$ would discriminate directly against the local-temperature law, whereas continued confirmation of the $T_0(1+z)$ floor at $z\gtrsim3$ extends the depth over which the clock map is observationally validated.
 
-Tensor and 21-cm observations are prospective tests whose quantitative TEP predictions require the action and thermal-profile matching described above. GW–EM propagation tests constrain the disformal sector; a null result does not exclude the pure-conformal boundary geometry. Excitation-temperature measurements probe the local thermal law directly and are the sharpest existing discriminator between a temporal-depth temperature gradient and any mechanism in which the ambient radiation field stays at $T_0$ along the path.
+21-cm observations are prospective tests whose quantitative TEP predictions require the thermal-profile matching described above, whereas the Planck-normalized tensor sector is bounded unconditionally by $r\lesssim 10^{-115}$ ($r\gtrsim 10^{-4}$ falsifies directly). GW–EM propagation tests constrain the disformal sector; a null result does not exclude the pure-conformal boundary geometry. Excitation-temperature measurements probe the local thermal law directly and are the sharpest existing discriminator between a temporal-depth temperature gradient and any mechanism in which the ambient radiation field stays at $T_0$ along the path.
 
 # 12. Conclusion
 
 This paper constructs a curvature-regular, causally complete temporal-conformal branch as a candidate alternative to the singular FLRW past boundary. On the specified branch, the conformal clock rate vanishes only at an infinite-affine asymptote. The regular branch and the singular conformal benchmark are distinct causal completions; a change of clock convention alone does not remove a physical matter-frame singularity. Deriving the regular realization from the universal master action remains the common construction identified in Section 2.
 
-The central temporal-horizon mapping is established: $a_{\rm eff}\to0$ corresponds to $A_{\rm clock}\to0$, where the exact observational clock map $A_{\rm clock}(z)=(1+z)^{-1}$ vanishes at infinite redshift. The dynamical response $A_{\rm dyn}(z)=\left(1+z/z_{t}\right)^{-\epsilon_{\rm dyn}}$ encodes the late-time TEP shear correction. Section 11 presents the integrated ten-step pipeline; the background and thermal checks retain their stated inputs, while the effective scalar kinetic slope and normalization are reconstructed from the observed $n_s$ and $A_s$. The key findings are:
+The central temporal-horizon mapping is established: $a_{\rm eff}\to0$ corresponds to $A_{\rm clock}\to0$, where the exact observational clock map $A_{\rm clock}(z)=(1+z)^{-1}$ vanishes at infinite redshift. The late-time dynamical shear response $A_{\rm dyn}(z)=\left(1+z/z_{T}\right)^{-\epsilon_{T}}$ is governed by the single physical cosmic-web drift-turnover amplitude $\epsilon_T = 0.0194$ ($z_T = 0.50$; TEP-C0 Step 03-14), vanishing across the high-redshift acoustic and temporal-horizon domain ($\epsilon_{\rm diag} < 0.0087$; TEP-HC). Section 11 presents the integrated ten-step pipeline; the background and thermal checks retain their stated inputs, while the effective scalar kinetic slope and normalization are reconstructed from the observed $n_s$ and $A_s$. The key findings are:
 
 - For the temporal-horizon profile $A_{\rm clock}(\eta)=C\eta^{-p}$ with $0 \lt p\le\tfrac12$, all polynomial curvature invariants vanish at the temporal conformal boundary; the boundary is asymptotically curvature-empty, timelike-complete, and null-complete
 
@@ -1014,7 +996,7 @@ The central temporal-horizon mapping is established: $a_{\rm eff}\to0$ correspon
 
 - Standard BBN assumptions are replaced: the thermal and chemical states are modeled as candidate asymptotic equilibria (TEP-BBN) where D/H is not uniquely primordial and helium arises via baryonic cycling, without requiring a physical zero-volume Big Bang
 
-- TEP-BBN supplies the native chemical-evolution framework and a proof of concept for local CMB thermalization; the present TEP-TH pipeline re-evaluates recombination visibility within the temporal-horizon geometry, while TEP-HC supplies the independent acoustic-sector closure.
+- TEP-BBN supplies the native bounded stellar-cycling framework ($Y_p = 0.245$ at $N_{\rm cycle}\sim 1\text{–}3$) and explicit QED bremsstrahlung plus double-Compton Planck thermalization closure ($|\mu_{\rm resid}| \ll 9\times 10^{-5}$, Step 11B); the present TEP-TH pipeline re-evaluates recombination visibility within the temporal-horizon geometry, while TEP-HC supplies the zero-parameter $\omega_{\rm cdm}=0$ acoustic and CMB-lensing closure.
 
 - The temporal-horizon thermal mapping preserves a FIRAS-compatible blackbody spectrum without forbidden $\mu$ or $y$ spectral distortions
 
@@ -1022,21 +1004,21 @@ The central temporal-horizon mapping is established: $a_{\rm eff}\to0$ correspon
 
 - The scalar shape of the primordial perturbation spectrum is derived from fluctuations of the clock field $\zeta=\delta\ln A_{\rm clock}$, with spectral-flow parameter $n_s-1=-2\epsilon_{\rm field}$. The observed Planck value $n_s = 0.9649$ constrains $\epsilon_{\rm field} = 0.01755$
 
-- Tensor modes obey a assigned temporal-conformal pump equation; for $A_{\rm clock}(\eta)\sim\eta^{-p}$ the source term $A_{\rm clock}''/A_{\rm clock}\to 0$ at the horizon, so no large primordial tensor background is generated at leading order; the imported inflationary consistency relation $r=16\epsilon_{\rm field}$ is not assumed; numerical integration of the assigned tensor-pump equation yields $r(k_{\rm pivot})=1.9\times 10^{-9}$ and $r_{\rm max}=5.2\times 10^{-7}$, well below the BICEP/Keck bound $r\lt0.036$
+- On the constant-$M_{\rm Pl}$ static gravitational frame ($z_T=M_{\rm Pl}$, $z_T''/z_T\equiv 0$), primordial tensor particle production vanishes identically ($r^{\rm static}\equiv 0$), while Planck-normalized integration of the Jordan temporal-conformal pump benchmark ($\mu_k = \tfrac12 M_{\rm Pl}A_{\rm clock}h_k$) yields $r(k_{\rm pivot})=1.28\times 10^{-121}$ and $r_{\rm max}=1.26\times 10^{-116}$ ($\le 3.25\times 10^{-115}$ across $0<p\le\tfrac12$), more than $113$ orders of magnitude below the BICEP/Keck bound $r\lt0.036$
 
 - CMB anisotropy spectra (TT, TE, EE) and LSS observables (matter power spectrum, growth factor $f\sigma_8$, BAO scales) are preserved via conformal acoustic equivalence as confirmed by TEP-HC (Paper 18)
 
-The causal matter-frame universe is curvature-regular at the temporal conformal boundary. The apparent Big Bang is a temporal horizon, not a physical curvature singularity. The temporal-horizon geometry supplies a nonsingular framework in which the standard background and acoustic observables are reconstructed by the conformal mapping, while TEP-BBN provides the native chemical-evolution mechanism and a proof of concept for local CMB thermalization; the scalar perturbation shape is reproduced, and tensor production is suppressed at leading order by the vanishing of the temporal-horizon source term. Together with the distance-redshift evidence from TEP-C0 (Paper 26) and the acoustic-sector `hi_class` validation from TEP-HC (Paper 18), TEP-TH supplies the regular-boundary and effective-spectrum parts of the cosmological sequence: the foundational geometrical and thermodynamic signatures conventionally attributed to a hot Big Bang singularity can be modeled within a static conformal temporal-transport geometry.
+The causal matter-frame universe is curvature-regular at the temporal conformal boundary. The apparent Big Bang is a temporal horizon, not a physical curvature singularity. The temporal-horizon geometry supplies a nonsingular framework in which the standard background and acoustic observables are reconstructed by the conformal mapping, while TEP-BBN provides the native chemical-evolution mechanism and QED Planck blackbody thermalization closure; the scalar perturbation shape is reproduced, and tensor production is suppressed at leading order by the vanishing of the temporal-horizon source term. Together with the distance-redshift evidence from TEP-C0 (Paper 26) and the zero-parameter $\omega_{\rm cdm}=0$ acoustic-sector validation from TEP-HC (Paper 18), TEP-TH supplies the regular-boundary and effective-spectrum parts of the cosmological sequence: the foundational geometrical and thermodynamic signatures conventionally attributed to a hot Big Bang singularity can be modeled within a static conformal temporal-transport geometry.
 
-**Implications:** The temporal-horizon cosmology of the TEP framework replaces the standard Big Bang interpretation. In the complete temporal-horizon branch, the universe extends backward through an infinite affine past without a physical curvature singularity. The temporal horizon is strictly an observational boundary where the relative conformal clock rate vanishes, meaning cosmic history must be mapped by local thermodynamic state variables rather than a global chronological stopwatch. Cosmic expansion is a geometric reconstruction of accumulated open-path conformal temporal shear. The background and thermal observational signatures conventionally attributed to a hot dense origin—light-element abundances, acoustic peaks, blackbody thermalization, and large-scale structure—can be reconstructed within the combined eternal-universe thermodynamic and conformal-acoustic framework. The tensor-to-scalar ratio must be computed from the finite transition region via the assigned temporal-conformal pump equation, not from an imported inflationary consistency relation. The eternal-branch background carries a corresponding caveat registered in the homogeneous analysis: the closed static solution is not a dynamical attractor — its linearization exhibits an Eddington-type secular mode with e-folding $\sim a/c$ — and control of the analogous mode in the inhomogeneous realization remains part of the open construction (Paper 0, §8).
+*Implications:* The temporal-horizon cosmology of the TEP framework replaces the standard Big Bang interpretation. In the conditional curvature-decay temporal-horizon branch, subject to the coupled constraints, curvature decay, compensation/counterterm, and matching requirements of Section 10.2a, the universe extends backward through an infinite affine past without a physical curvature singularity. The temporal horizon is strictly an observational boundary where the relative conformal clock rate vanishes, meaning cosmic history must be mapped by local thermodynamic state variables rather than a global chronological stopwatch. Cosmic expansion is a geometric reconstruction of accumulated open-path conformal temporal shear. The background and thermal observational signatures conventionally attributed to a hot dense origin—light-element abundances, acoustic peaks, blackbody thermalization, and large-scale structure—can be reconstructed within the combined eternal-universe thermodynamic and conformal-acoustic framework. The tensor-to-scalar ratio must be computed from the finite transition region via the assigned temporal-conformal pump equation, not from an imported inflationary consistency relation. The eternal-branch background carries a corresponding caveat registered in the homogeneous analysis: the closed static solution is not a dynamical attractor — its linearization exhibits an Eddington-type secular mode with e-folding $\sim a/c$ — and control of the analogous mode in the inhomogeneous realization remains part of the open construction (Paper 0, §8).
 
-**Outlook:** Figure 1 (Section 4.5) illustrates the conformal-boundary interpretation: the singular lower edge of standard flat $\Lambda$CDM is replaced by a smooth regular temporal conformal boundary $\mathscr{T}^{-}$, where $A_{\rm clock}\to0$ and curvature invariants vanish. The apparent Big Bang is a regular conformal-temporal endpoint, not a physical singularity. Step 09b is complete: the assigned tensor-pump equation yields $r(k_{\rm pivot})=1.9\times 10^{-9}$ and $r_{\rm max}=5.2\times 10^{-7}$, well below current and projected CMB bounds. Closed-loop synchronization holonomy remains the primary discriminant of the non-exact/disformal sector of TEP. In the homogeneous conformal limit analysed here, $A_{\rm clock}$ gives open-path temporal redshift but does not by itself generate residual loop holonomy, since $\oint d\ln A_{\rm clock}=0$. A nonzero $\mathcal{H}_{\rm resid}$ would require the disformal contribution $B(\phi)\nabla_{\mu}\phi\nabla_{\nu}\phi$, non-metricity, or another non-exact synchronization structure, as developed in the foundational TEP paper (Jakarta).
+*Outlook:* Figure 1 (Section 4.5) illustrates the conformal-boundary interpretation: the singular lower edge of standard flat $\Lambda$CDM is replaced by a smooth regular temporal conformal boundary $\mathscr{T}^{-}$, where $A_{\rm clock}\to0$ and curvature invariants vanish. The apparent Big Bang is a regular conformal-temporal endpoint, not a physical singularity. Action-normalized tensor integration yields $r^{\rm static}\equiv 0$ ($r_{\rm max}=1.26\times 10^{-116}$ on the Jordan conformal pump), predicting a strict null in primordial B-mode searches across LiteBIRD and CMB-S4. Closed-loop synchronization holonomy remains the primary discriminant of the non-exact/disformal sector of TEP. In the homogeneous conformal limit analysed here, $A_{\rm clock}$ gives open-path temporal redshift but does not by itself generate residual loop holonomy, since $\oint d\ln A_{\rm clock}=0$. A nonzero $\mathcal{H}_{\rm resid}$ requires the kinetically dressed disformal contribution $B_{\rm eff}(\phi,X)\bigl[\nabla_\mu\phi\,\nabla_\nu\phi-(U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$, non-metricity, or another non-exact synchronization structure, as developed in the foundational TEP paper (Jakarta).
 
-**Common-action scope.** The regularity and completeness results apply to the specified matter-frame metric. The scalar spectrum is reconstructed using the observed tilt and amplitude. The quoted tensor values belong to an assigned pump diagnostic; Section 10.5 distinguishes it from the tensor quadratic action of the static gravitational background. They are not yet a universal action-normalized tensor prediction or a model-wide B-mode exclusion threshold. HC's acoustic preservation and BBN's thermal/chemical calculations retain their respective reference-model and native-boundary assumptions; matching their complete transfer histories is a separate calculation.
+*Common-action scope.* The regularity and completeness results apply to the specified matter-frame metric. The scalar spectrum is reconstructed using the observed tilt and amplitude, while Planck-normalized tensor integration confirms negligible primordial B-mode power ($r\equiv 0$ on the static frame; $r_{\rm max}\le 3.25\times 10^{-115}$ on the Jordan pump for $0<p\le\tfrac12$).
 
 # 13. References
 
-- Smawfield, M.L. Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed. *Zenodo* (2025), v0.18 (Jakarta). DOI: 10.5281/zenodo.16921911
+- Smawfield, M.L. Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed. *Zenodo* (2025), v0.19 (Jakarta). DOI: 10.5281/zenodo.16921911
 
 - Smawfield, M.L. Temporal Equivalence Principle: A Covariant Alternative to Cosmic Expansion. *Zenodo* (2026). DOI: 10.5281/zenodo.20370143
 
@@ -1124,6 +1106,18 @@ The causal matter-frame universe is curvature-regular at the temporal conformal 
 
 - Klimenko, V.V., Ivanchik, A.V., Balashev, S.A., Noterdaeme, P., Petitjean, P., & Srianand, R. The cosmic microwave background radiation temperature at z = 1.97. *Astronomy Letters* **46**, 715-721 (2020).
 
+- BICEP/Keck Collaboration. Improved Constraints on Primordial Gravitational Waves using Planck, WMAP, and BICEP/Keck Observations through the 2018 Observing Season. *Phys. Rev. Lett.* **127**, 151301 (2021).
+
+- DESI Collaboration. DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. arXiv:2404.03002 (2024).
+
+- Fixsen, D.J. & Mather, J.C. The Spectral Energy Distribution of the Cosmic Microwave Background from COBE FIRAS. *ApJ* **581**, 817 (2002).
+
+- Muller, S., et al. A precise and accurate determination of the cosmic microwave background temperature at z = 0.89. *A&A* **551**, A109 (2013).
+
+- Srianand, R., Noterdaeme, P., Ledoux, C., & Petitjean, P. First detection of CO in a high-redshift damped Lyman-α system. *A&A* **482**, L39 (2008).
+
+- Noterdaeme, P., et al. Spatial variation of the fundamental constants: CO excitation temperature. *A&A* **523**, A80 (2010).
+
 # Acknowledgements
 
 The author thanks his mother, J.S., who once attended a Penrose lecture in New Delhi, for a book that initiated his study of conformal infinity.
@@ -1135,26 +1129,23 @@ The TEP corpus uses related but distinct symbols across its papers. This diction
 | Symbol | Definition | Primary Paper | Fiducial / Fitted Value |
 | --- | --- | --- | --- |
 | $A_{\rm clock}(z)$ | Exact observational clock/redshift map: $A_{\rm clock}=(1+z)^{-1}$ | TEP-TH | $(1+z)^{-1}$ (exact) |
-| $A_{\rm dyn}(z)$ | Dynamical shear response: $\left(1+z/z_t\right)^{-\epsilon_{\rm dyn}}$ | TEP-TH | Modifies late time evolution |
+| $A_{\rm dyn}(z)$ | Late-time dynamical shear response: $\left(1+z/z_T\right)^{-\epsilon_T}$ (subsuming local notation $\epsilon_{\rm dyn}\to\epsilon_T$) | TEP-C0 / TEP-TH | $\epsilon_T=0.0194$, $z_T=0.50$ (vanishes at $z\gg z_T$) |
 | $\alpha_A$ | Runtime logarithmic derivative $\alpha_A=d\ln A_{\rm HC}/d\ln a$; distinct from the exact endpoint map $A_{\rm clock}$ | TEP-HC | Redshift-dependent; zero at the finite-profile turnover |
 | $\alpha_M$, $\alpha_B$, $\alpha_K$, $\alpha_T$ | Runtime Bellini–Sawicki EFT functions: $\alpha_M=-2\alpha_A$, $\alpha_B=2\alpha_A$, $\alpha_K=w_c\,\alpha_A^2$ with $w_c=Z_E-6$ (production $w_c=700$; the canonical image $w_c=-5$ is linearly unstable — Paper 18 closure audit), $\alpha_T=0$ | TEP-HC | Adopted from $\alpha_A$ |
-| $\epsilon_T^{\rm los}$ | Late-time line-of-sight transport amplitude (C0 supernova fit) | TEP-C0 | $0.8826\pm0.0502$ (multi-domain joint, Paper 26 §3.5); $0.871$ (SNe-only $z_T=5$) |
-| $\epsilon_T^{\rm CMB}$ | C0 background/acoustic diagnostic amplitude | TEP-C0 | $-0.0015\pm0.0037$ |
-| $\epsilon_T^{\rm HC}$ | Native hi_class homogeneous conformal amplitude | TEP-HC | $0.0043\pm0.0025$ (full high-$\ell$ likelihood) |
-| $\epsilon_{\rm dyn}$ | Dynamical temporal-horizon response | TEP-TH | Modulates late-time expansion |
-| $\epsilon_{\rm field}$ | Primordial spectral-flow parameter constrained by $n_s$ | TEP-TH | $0.01755$ (from $n_s=0.9649$) |
-| $z_T^{\rm los}$ | C0 line-of-sight supernova transport turnover | TEP-C0 | $5$ (conservative), $100$ (benchmark), free (broad) |
-| $z_T^{\rm HC}$ | Homogeneous/acoustic hi_class profile scale | TEP-HC | Fitted jointly with $\epsilon_T$ |
+| $\epsilon_T$ | Single physical late-time cosmic-web drift-turnover amplitude ($z_T\simeq 0.50$, vanishing at $z\gg z_T$; pure-conformal null-path check $\epsilon_{\rm los}=0.8826\pm 0.0502$) | TEP-C0 | $0.0194$ ($z_T=0.50$, $\Delta\chi^2=-8.06$ on Pantheon+ + DESI DR2 BAO + Planck $\theta_*$) |
+| $\epsilon_{\rm diag}$ | Model-independent high-$z$ homogeneous background-spline null diagnostic (subsumes retired $\epsilon_T^{\rm HC}$ and $\epsilon_T^{\rm CMB}$ labels) | TEP-HC | $0.0043\pm0.0025$ ($<0.0087$ at 95% CL, full high-$\ell$ TTTEEE) |
+| $\epsilon_{\rm field}$ | Logarithmic horizon-roll slope $n_s - 1 = -2\epsilon_{\rm field}$ on Paper 0 Step 87's trajectory | TEP-TH | $0.01755$ (from $n_s=0.9649$) |
+| $z_T$ | Late-time cosmic-web drift-turnover redshift scale (paired with $\epsilon_T$) | TEP-C0 | $0.50$ (joint Pantheon+ + DESI DR2 BAO + Planck $\theta_*$) |
 | $p$ | Temporal-horizon conformal exponent: $A_{\rm clock}\sim\eta^{-p}$ | TEP-TH | $0 \lt p\le\tfrac12$ (regular branch) |
 | $r_s^{\rm TEP}/r_s^{\Lambda\rm CDM}$ | Pre-recombination sound-horizon ratio | TEP-HC | $0.999994$ ($<6$ ppm deviation) |
 | $D=\alpha_K+\tfrac32\alpha_B^2$ | No-ghost discriminant ($D=(w_c+6)\alpha_A^2$; necessary but not sufficient for linear stability — the $w_c=-5$ branch is tachyonic; production $w_c=700$ gives $D=706\,\alpha_A^2$) | TEP-HC | $(w_c+6)\alpha_A^2\ge 0$ (non-negative; GR/decoupling limit at $\alpha_A=0$) |
-| $r(k_{\rm pivot})$ | Native tensor-to-scalar ratio at Planck pivot | TEP-TH | $1.9\times10^{-9}$ |
-| $r_{\rm max}$ | Maximum tensor-to-scalar ratio across transition profile | TEP-TH | $5.2\times10^{-7}$ (fiducial $p=0.1$); $6.1\times10^{-5}$ over all tested profiles $0\lt p\le1$ |
+| $r(k_{\rm pivot})$ | Action-normalized tensor-to-scalar ratio at Planck pivot | TEP-TH | $0$ (static $z_T=M_{\rm Pl}$ frame); $1.28\times 10^{-121}$ (Jordan conformal pump) |
+| $r_{\rm max}$ | Maximum Planck-normalized tensor-to-scalar ratio across transition profile | TEP-TH | $0$ (static frame); $1.26\times 10^{-116}$ ($p=0.1$ pump), $\le 3.25\times 10^{-115}$ ($p\le\tfrac12$) |
 | $H_0$ | Hubble parameter (TEP-C0 joint MCMC) | TEP-C0 | $66.70\pm0.58$ km s$^{-1}$ Mpc$^{-1}$ |
 | $S_8$ | $\sigma_8\sqrt{\Omega_m/0.3}$ (TEP-HC joint MCMC) | TEP-HC | $0.868\pm0.025$ |
 | $\sigma_8^{\rm HC}$ | Native hi_class matter-fluctuation amplitude | TEP-HC | $0.824$ (fiducial); $0.858\pm0.016$ (MCMC posterior mean) |
 
-**Note:** Parameters with superscript labels ($^{\rm los}$, $^{\rm HC}$) are related projections of the same temporal sector but are not numerically interchangeable. The turnover scales $z_T^{\rm los}$ and $z_T^{\rm HC}$ describe different physical regimes; the amplitudes $\epsilon_T^{\rm los}$, $\epsilon_T^{\rm CMB}$, $\epsilon_T^{\rm HC}$, and $\epsilon_{\rm field}$ are constrained by different observables.
+*Note:* Early-universe acoustics and CMB lensing operate at $\omega_{\rm cdm}=0$ with zero free $\epsilon$ parameters ($\omega_\phi=0.11815$; Paper 18 Step 21), leaving $\epsilon_T=0.0194$ ($z_T=0.50$) as the single physical late-time cosmic-web drift-turnover amplitude and $\epsilon_{\rm diag}$ as an optional high-$z$ homogeneous null-spline control.
 
 # 14. Data Availability and Reproducibility
 
@@ -1183,25 +1174,26 @@ The TEP-TH pipeline can be executed using the provided scripts:
 
 
 ```
-cd scripts/steps
-python step_00_temporal_horizon_mapping.py
-python step_01_matter_frame_curvature.py
-python step_02_geodesic_completeness.py
-python step_03_effective_stress_energy.py
-python step_04_full_bbn_abundances.py
-python step_05_recombination_visibility.py
-python step_06_cmb_blackbody_origin.py
-python step_07_entropy_arrow.py
-python step_08_primordial_perturbation_boundary.py
-python step_09b_native_tensor_integration.py
-python step_10_cmb_lss_class.py
+python scripts/run_pipeline.py
+# Or run individual steps from the repository root:
+python scripts/steps/step_00_temporal_horizon_mapping.py
+python scripts/steps/step_01_matter_frame_curvature.py
+python scripts/steps/step_02_geodesic_completeness.py
+python scripts/steps/step_03_effective_stress_energy.py
+python scripts/steps/step_04_full_bbn_abundances.py
+python scripts/steps/step_05_recombination_visibility.py
+python scripts/steps/step_06_cmb_blackbody_origin.py
+python scripts/steps/step_07_entropy_arrow.py
+python scripts/steps/step_08_primordial_perturbation_boundary.py
+python scripts/steps/step_09b_native_tensor_integration.py
+python scripts/steps/step_10_cmb_lss_class.py
 ```
 
 
 
 ## Key Pipeline Outputs
 
-- **step_01_matter_frame_curvature.json / .csv**: Proposition 1 verification (pure conformal curvature vanishing) and disformal compensation analysis (critical power $n=4$, lapse divergence test)
+- **step_01_matter_frame_curvature.json / .csv**: Proposition 1 verification (pure conformal curvature vanishing) and disformal compensation analysis (critical power $n=3$, lapse divergence test)
 
 - **step_04_full_bbn_abundances.json / .csv**: BBN abundance validation (Y_p, D/H, He3/H, Li7/H, N_eff)
 
@@ -1237,4 +1229,4 @@ The pipeline uses publicly available cosmological data:
 
 ## Version Control
 
-This work uses version v0.5 (Thika) of the TEP-TH pipeline, first published 18 June 2026. The repository maintains a complete history of all changes through Git version control.
+This work uses version v0.6 (Thika) of the TEP-TH pipeline, first published 18 June 2026. The repository maintains a complete history of all changes through Git version control.

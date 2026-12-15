@@ -1,10 +1,10 @@
-[16:22:19] [INFO] 
-[16:22:19] [INFO] ================================================================================
-[16:22:19] [INFO]    Starting step_09b_native_tensor_integration
-[16:22:19] [INFO] ================================================================================
-[16:22:19] [INFO] 
-[16:22:20] [SUCCESS] Step step_09b_native_tensor_integration completed
-[16:22:20] [INFO] r_max = 0.00062581
-[16:22:20] [INFO] r_at_pivot = 8.7e-06
-[16:22:20] [INFO] r_analytic = 0.00446742
-[16:22:20] [INFO] Below BK bound: True
+[17:43:19] [INFO] 
+[17:43:19] [INFO] ================================================================================
+[17:43:19] [INFO]    Starting step_09b_native_tensor_integration
+[17:43:19] [INFO] ================================================================================
+[17:43:19] [INFO] 
+[17:43:41] [SUCCESS] Step step_09b_native_tensor_integration completed
+[17:43:41] [INFO] r_max = 0.0
+[17:43:41] [INFO] r_at_pivot = 0.0
+[17:43:41] [INFO] r_analytic = 0.0
+[17:43:41] [INFO] Below BK bound: True
