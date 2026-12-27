@@ -1,4 +1,5 @@
-v0.6 (Thika) — 15 December 2026 — Dual-frame thermodynamic equivalence and geodesic-complete temporal-horizon alignment
+v0.7 (Thika) — 27 December 2026 — Perturbation-boundary refinement, parameter-dictionary sync, and cross-referencing
 
-- Established the exact dual-frame equivalence between static-space chronometric unit calibration and matter-frame thermal evolution across the asymptotic past temporal horizon
-- Aligned early-universe spectral-flow and disformal curvature-regularity formulations with the standalone two-metric chronometric framework and synchronized companion citations
+- Refined the native tensor-to-scalar upper-bound hierarchy separating the fiducial curvature-regular branch (<= 3.25e-115), the robustness corner (<= 1.33e-114), and the curvature-excluded boundary (<= 1.47e-114).
+- Synchronized the cosmological parameter dictionary with converged high-ell TTTEEE MCMC bounds (S_8 = 0.8337 +/- 0.0097, sigma_8 = 0.8225 +/- 0.0055) and updated the DESI DR2 native-background CPL projection range.
+- Added Paper 9 (Istanbul) to the references, streamlined recombination-visibility prose, and standardized equation boxing and numbering.

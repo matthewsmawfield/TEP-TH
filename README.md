@@ -5,8 +5,8 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Author:** Matthew Lukin Smawfield  
-**Version:** v0.6 (Thika)  
-**First published:** 18 June 2026 · **Last updated:** 15 December 2026
+**Version:** v0.7 (Thika)  
+**First published:** 18 June 2026 · **Last updated:** 27 December 2026
 **Status:** Preprint  
 **DOI:** [10.5281/zenodo.20723059](https://doi.org/10.5281/zenodo.20723059)  
 **Website:** [https://mlsmawfield.com/tep/th/](https://mlsmawfield.com/tep/th/)  
@@ -222,7 +222,7 @@ If using this work, please cite:
   title        = {Temporal Equivalence Principle: Temporal Horizon Cosmology and the Absence of a Physical Big Bang Singularity},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {0.6 (Thika)},
+  version      = {0.7 (Thika)},
   doi          = {10.5281/zenodo.20723059},
   url = {https://mlsmawfield.com/tep/th}
 }
